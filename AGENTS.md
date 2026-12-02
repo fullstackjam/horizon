@@ -8,7 +8,7 @@ Read [HORIZON.md](HORIZON.md) for editorial scoring, feed curation, and `cron-jo
 Requires Python 3.11+ and `uv` (`uv.lock`).
 
 ```bash
-uv sync --frozen                                # Install locked dependencies
+uv sync --frozen --extra dev                    # Install locked + dev (pytest) dependencies
 uv run pytest                                   # Run full test suite
 uv run pytest tests/test_rss.py -k "encoding"   # Run a targeted test
 uv run python scripts/build_reading_site.py     # Build static reading site into ./public
