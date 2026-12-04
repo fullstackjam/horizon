@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>给自己留一点阅读时间 · Jam's Reading List</title><meta name="description" content="一些值得认真读，也值得以后重读的文章。">
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='56'%3E📖%3C/text%3E%3C/svg%3E"></head>
+<body><div class="wrap"><header class="brand"><a class="wordmark" href="/">Jam's Reading List</a><a class="small" href="/archive/">往期清单 ↗</a></header>
+<main><p class="eyebrow">本期候选 · 2026-12-04</p><h1>给自己留一点阅读时间</h1>
+<p class="intro">一些值得认真读，也值得以后重读的文章。先看看推荐理由，再决定打开原文、读一读，或者收进自己的阅读清单。</p>
+<article><blockquote>
+<p>从 182 篇候选中选出 8 篇值得读的文章。</p>
+</blockquote>
+<hr />
+<p><strong>本期值得读</strong></p>
+<ol>
+<li><a href="#item-reading-1">基础模型可借训练数据中的线索进行推理</a> ⭐️ 8.1/10</li>
+<li><a href="#item-reading-2">联网搜索 LLM API 中查询扇出的外部审计方法：派生查询、来源与可观测性</a> ⭐️ 8.0/10</li>
+<li><a href="#item-reading-3">用分类器测量文本中的人类价值：判定规则、偏差与群体比较</a> ⭐️ 8.0/10</li>
+<li><a href="#item-reading-4">评委看到什么，决定它测量什么：在可验证金融问答上用 LLM 评委检查训练标签</a> ⭐️ 7.8/10</li>
+<li><a href="#item-reading-5">LLM 推理的序贯停止规则</a> ⭐️ 7.8/10</li>
+<li><a href="#item-reading-6">仅含一个催化剂的催化 P 系统是计算完备的</a> ⭐️ 7.5/10</li>
+<li><a href="#item-reading-7">被抑制还是缺失？语言模型遗忘的统计检验</a> ⭐️ 7.5/10</li>
+<li><a href="#item-reading-8">结构化工具对小模型编码代理有多大帮助？一项代码定位的预注册规模研究</a> ⭐️ 7.5/10</li>
+</ol>
+<hr />
+<h2>本期值得读</h2>
+<p><a id="item-reading-1"></a></p>
+<h3><a href="https://arxiv.org/abs/2610.06851">基础模型可借训练数据中的线索进行推理</a> ⭐️ 8.1/10</h3>
+<p>这篇机器学习论文研究基础模型回复开头的 token 线索如何触发推理：固定“Okay”式起始线索可明显提升数学与代码表现，作者并用因果数据干预把普通词改造成推理线索，追溯其与训练数据的关联。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 摘要给出的证据很具体：固定“Okay”式起始线索把 Olmo-3-7B 的 MATH-500 pass@1 从 42% 提到 78%，而因果数据干预能把“chicken”变成有效推理线索，说明线索效应可追溯到训练数据，而非只是偶然提示。长期有用的是这种从数据分布解释模型行为的路径，以及拒答/顺从行为的延伸。仅见摘要，方法细节与基线仍待核验。</p>
+<p><strong>「什么时候再读」</strong> 当你调试基础模型的推理触发词、分析训练数据如何塑造拒答行为，或评估此类“线索—行为”因果主张时，可回看本文；目前只读到摘要，复现实验与方法细节需待全文。</p>
+<p><strong>标签</strong>: <code>#machine learning</code>, <code>#language-model reasoning</code>, <code>#training data</code>, <code>#model behavior</code>, <code>#AI safety</code></p>
+<hr />
+<p><a id="item-reading-2"></a></p>
+<h3><a href="https://arxiv.org/abs/2612.03698">联网搜索 LLM API 中查询扇出的外部审计方法：派生查询、来源与可观测性</a> ⭐️ 8.0/10</h3>
+<p>本文提出通过公开 API 外部审计联网 LLM 的查询扇出，围绕七项原则设计可复现流程，并在四个系统上做配对实验；正文缺失或被截断，无法可靠评价，以下仅据摘要。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 摘要给出的具体证据有分量：2,015 条派生查询仅 9%与原始查询字面相同，同一执行中仅 13%逐字重现，192 组中有 18 组搜索决策翻转；提示语言对查询和来源的影响大于用户来源地。更长远看，七项原则、预注册式判定和可复现的配对设计，以及提出 API 应暴露的字段，比具体模型版本更耐用。但只有摘要，无法核查表格与完整论证。</p>
+<p><strong>「什么时候再读」</strong> 当你需要评估联网搜索 LLM 的查询改写、来源偏差或可审计性时，可回来参照其七项原则与实验设计；注意结论基于 2026 年的四个模型版本，且全文未提供。</p>
+<p><strong>标签</strong>: <code>#LLM search auditing</code>, <code>#query fan-out</code>, <code>#API observability</code>, <code>#reproducibility</code>, <code>#information retrieval</code></p>
+<hr />
+<p><a id="item-reading-3"></a></p>
+<h3><a href="https://arxiv.org/abs/2601.14172">用分类器测量文本中的人类价值：判定规则、偏差与群体比较</a> ⭐️ 8.0/10</h3>
+<p>作者把测量新闻与政党宣言中施瓦茨价值观的文本分类器当作测量工具来检验：在 ValueEval'24 的 14,569 句专家标注上，句级宏 F1 调参并不能保证价值提及的计数与跨群体比较正确，判定规则本身就是仪器的一部分。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 具体发现支撑论点：默认阈值少计 39% 的价值提及，按宏 F1 调阈值则多计 28%；平均校准概率会压缩宣言与新闻的差异，按错误率校正又把差异放大约 3.9 倍；用各组自身标注校正能找回 86% 的显著语种差异，原始计数只有 49%。可迁移的洞见是把判定阈值与校正方式视为测量仪器的一部分，而非训练后的技术细节。局限是可见文本仅为摘要，实验设计与适用范围无法核实。</p>
+<p><strong>「什么时候再读」</strong> 打算用分类器或大模型给文本打标签、再据此比较媒体或群体的价值倾向时，回来核对阈值与校正方案；评审类似测量研究时也可重读。但结论限于 ValueEval'24 与 Gemma-2-9B 的设置。</p>
+<p><strong>标签</strong>: <code>#computational social science</code>, <code>#text classification</code>, <code>#measurement validity</code>, <code>#NLP evaluation</code>, <code>#human values</code></p>
+<hr />
+<p><a id="item-reading-4"></a></p>
+<h3><a href="https://arxiv.org/abs/2612.04322">评委看到什么，决定它测量什么：在可验证金融问答上用 LLM 评委检查训练标签</a> ⭐️ 7.8/10</h3>
+<p>本文以 19,269 道可由计算核验的金融问答为材料，配以构造错误答案，考察五个 LLM 评委所见信息如何改变测量的构念。核心论点是：评委的信息集应视为测量协议的一部分，重复性或一致性不足以证明测量效度。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 最值得读的是把“评委看到什么”当作实验变量：参考答案可见时，本意测问题确定性的题项也会区分正误答案，较大评委的归一化区分度达支持题的 94–99%；隐藏答案则消除成对区分。对全体一致的模型—参考答案分歧，四个评委评已验证参考答案时 AUROC 为 0.64–0.75，评模型答案时为 0.49–0.62。这组对照把重复性与效度分开，可长期用于检查 LLM 评审协议。</p>
+<p><strong>「什么时候再读」</strong> 当你要用 LLM 评委或模型一致性替代答案键，或要解释评审分数为何随可见信息变化时，可回来重读。注意本文判断仅依据摘要，金融问答场景也有限。</p>
+<p><strong>标签</strong>: <code>#LLM evaluation</code>, <code>#measurement validity</code>, <code>#model-as-judge</code>, <code>#financial QA</code>, <code>#benchmark reliability</code></p>
+<hr />
+<p><a id="item-reading-5"></a></p>
+<h3><a href="https://arxiv.org/abs/2612.04034">LLM 推理的序贯停止规则</a> ⭐️ 7.8/10</h3>
+<p>论文把大模型长上下文推理解释为序贯证据累积：每个样本、词元或步骤都提供信息，何时停止应按统计检验而非固定预算或熵早停处理。作者用 e 过程构造停止规则，借 Ville 不等式在数据依赖时刻控制第一类错误。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 值得读的是它把推理停止从工程启发式提升为有有限样本错误控制的序贯检验：Beta 混合 e 过程与 Robbins 拼接下注 e 过程分别给出 O(√(n log n)) 和 O(√(n log log n)) 的边界，后者速率最优但非常数最优。自一致性只认证众数而非正确性，以及 PaTH 逐输入证书受上下文内依赖所限而留待解决，这些限定比 60 题中认证 59 题、其中一个众数错误的结果更耐久。</p>
+<p><strong>「什么时候再读」</strong> 当你需要为推理采样或早停设置可解释的错误控制规则，或想复核 e 过程与自一致性、PaTH 证书如何结合时再读；目前所给内容仅为摘要，完整证明与实验细节未能评估。</p>
+<p><strong>标签</strong>: <code>#sequential analysis</code>, <code>#LLM reasoning</code>, <code>#stopping rules</code>, <code>#e-processes</code>, <code>#statistical methodology</code></p>
+<hr />
+<p><a id="item-reading-6"></a></p>
+<h3><a href="https://arxiv.org/abs/2612.04280">仅含一个催化剂的催化 P 系统是计算完备的</a> ⭐️ 7.5/10</h3>
+<p>本文讨论仅有一个膜、一个催化剂的催化 P 系统：在最大并行模式下，从停机计算取结果，能否生成所有递归可枚举的自然数向量。作者给出肯定答案，推翻“一个催化剂不够”的猜想，并称该催化剂数已最优。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 值得关注的是证明思路而非口号：用空计数器上会阻塞的递减模拟，配合 U→UV 使对象群体每步按自身规模增加计数，再用成对产生、延迟销毁的群体得到精确乘积，最后借 MRDP 定理推出完备性。摘要还指出停机问题不可判定、单催化剂为最优。若能核对全文，这些构造对理解无零测试的计算模拟很有长期价值；但所给材料仅为摘要，完整定义与证明尚不能评估。</p>
+<p><strong>「什么时候再读」</strong> 当你重读膜计算完备性或催化剂数量下界时，可回来看它如何用阻塞递减与延迟销毁构造乘积；注意目前仅凭摘要，证明细节仍需查全文。</p>
+<p><strong>标签</strong>: <code>#membrane computing</code>, <code>#P systems</code>, <code>#computational completeness</code>, <code>#undecidability</code>, <code>#theoretical computer science</code></p>
+<hr />
+<p><a id="item-reading-7"></a></p>
+<h3><a href="https://arxiv.org/abs/2611.40372">被抑制还是缺失？语言模型遗忘的统计检验</a> ⭐️ 7.5/10</h3>
+<p>论文关注语言模型“遗忘”后知识究竟是被抑制、可被少量微调恢复，还是已真正缺失；作者提出一种基于统计检验的审计方法，用少量遗忘事实微调模型，再统计其他遗忘事实的答对率，并以数据隐含的机会水平控制误报。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 最有价值的是把“答不出”与“知识已缺失”拆成可检验的统计问题：先用少量遗忘事实微调，再比较其他事实的答对率与数据隐含的机会水平，并用误报率约束审计。摘要还称，输出、内部表示和编辑三类审计构成严格层级，梯度遗忘先隐藏知识、后将其删除。当前仅见摘要，证明、实验细节和适用限制无法核对，应把它当作问题框架与审计设计的参考，而非已确证的结论。</p>
+<p><strong>「什么时候再读」</strong> 当你需要审计某个“已遗忘”模型、或设计可复现的遗忘评测时，可回到本文；若要判断其证明是否成立，则需先找到全文而非只看摘要。</p>
+<p><strong>标签</strong>: <code>#language-model-unlearning</code>, <code>#statistical-testing</code>, <code>#model-auditing</code>, <code>#privacy</code></p>
+<hr />
+<p><a id="item-reading-8"></a></p>
+<h3><a href="https://arxiv.org/abs/2610.33958">结构化工具对小模型编码代理有多大帮助？一项代码定位的预注册规模研究</a> ⭐️ 7.5/10</h3>
+<p>这项预注册研究在 500 个保留任务上检验代码图谱和嵌入工具如何影响编码代理的代码定位。九款 0.6B 至 32B 开源模型与安慰剂对照显示，工具主要帮助较小模型，因为工具更常把相关代码展示出来。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 值得读的是它把“工具是否有用”拆成暴露与转化：4B 带工具并未如预注册假设那样追平 32B；嵌入索引而非代码图谱带来主要增益，且增益在模型发布后创建的任务、shell harness、思考模式和 FP8 服务下仍复现。更耐久的观点是，工具主要让相关代码更常出现，而小模型把展示答案转成正确提交的比例更低。局限是这里只有摘要，无法核验方法、统计校正与完整限制，结论应保留条件性。</p>
+<p><strong>「什么时候再读」</strong> 当你考虑给小型编码代理加检索或代码图谱工具时，可回来核对“暴露与转化”的区分；若需要复现实验或判断统计稳健性，应等全文，本文仅据摘要。</p>
+<p><strong>标签</strong>: <code>#code localization</code>, <code>#coding agents</code>, <code>#pre-registered study</code>, <code>#LLM evaluation</code>, <code>#tool use</code></p>
+<hr /></article></main><footer>这是候选阅读清单，模型推荐仅供参考。收录由我自己决定。<br>由 <a href="https://github.com/Thysrael/Horizon">Horizon</a> 整理 · <a href="https://github.com/fullstackjam/horizon">源码与订阅配置</a></footer></div></body></html>

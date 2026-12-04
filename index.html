@@ -3,131 +3,86 @@
 <title>给自己留一点阅读时间 · Jam's Reading List</title><meta name="description" content="一些值得认真读，也值得以后重读的文章。">
 <link rel="stylesheet" href="/style.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='56'%3E📖%3C/text%3E%3C/svg%3E"></head>
 <body><div class="wrap"><header class="brand"><a class="wordmark" href="/">Jam's Reading List</a><a class="small" href="/archive/">往期清单 ↗</a></header>
-<main><p class="eyebrow">本期候选 · 2026-12-03</p><h1>给自己留一点阅读时间</h1>
+<main><p class="eyebrow">本期候选 · 2026-12-04</p><h1>给自己留一点阅读时间</h1>
 <p class="intro">一些值得认真读，也值得以后重读的文章。先看看推荐理由，再决定打开原文、读一读，或者收进自己的阅读清单。</p>
 <article><blockquote>
-<p>从 268 篇候选中选出 13 篇值得读的文章。</p>
+<p>从 182 篇候选中选出 8 篇值得读的文章。</p>
 </blockquote>
 <hr />
 <p><strong>本期值得读</strong></p>
 <ol>
-<li><a href="#item-reading-1">TreeWalker：避免跨行与跨树的重复计算</a> ⭐️ 8.6/10</li>
-<li><a href="#item-reading-2">征询偏好就能实现个性化吗？人机交互中 LLM 属性优先级的陈述与显示偏好</a> ⭐️ 8.2/10</li>
-<li><a href="#item-reading-3">LLM 防御评估报告了什么？越狱与提示注入防御论文审计</a> ⭐️ 8.1/10</li>
-<li><a href="#item-reading-4">青少年收钱散布关于避孕药的误导性说法</a> ⭐️ 8.0/10</li>
-<li><a href="#item-reading-5">以构造获知：用状态被植入、隐藏或从未存在的模型校准模型状态测量工具</a> ⭐️ 8.0/10</li>
-<li><a href="#item-reading-6">视觉语言模型的答案在医学图像病灶被擦除后仍持续存在：一项配对反事实评估</a> ⭐️ 8.0/10</li>
-<li><a href="#item-reading-7">深入 Shopify 2026 年 BFCM 滑板游戏</a> ⭐️ 8.0/10</li>
-<li><a href="#item-reading-8">当预算强制失效：强制“Wait”延长在 token 上限之外增益有限，且受逐次运行噪声影响</a> ⭐️ 7.8/10</li>
-<li><a href="#item-reading-9">瑞典的语言教学如何成为政治战场</a> ⭐️ 7.7/10</li>
-<li><a href="#item-reading-10">被同样地教，被同样地评分：为什么更好的模型犯同样的错误</a> ⭐️ 7.6/10</li>
-<li><a href="#item-reading-11">WER 里有什么？Whisper 苏丹阿拉伯语的可复现评估</a> ⭐️ 7.6/10</li>
-<li><a href="#item-reading-12">大语言模型知道自己见过什么吗？</a> ⭐️ 7.5/10</li>
-<li><a href="#item-reading-13">可恢复性不等于规则学习：语音自监督模型音系探针的诊断框架</a> ⭐️ 7.5/10</li>
+<li><a href="#item-reading-1">基础模型可借训练数据中的线索进行推理</a> ⭐️ 8.1/10</li>
+<li><a href="#item-reading-2">联网搜索 LLM API 中查询扇出的外部审计方法：派生查询、来源与可观测性</a> ⭐️ 8.0/10</li>
+<li><a href="#item-reading-3">用分类器测量文本中的人类价值：判定规则、偏差与群体比较</a> ⭐️ 8.0/10</li>
+<li><a href="#item-reading-4">评委看到什么，决定它测量什么：在可验证金融问答上用 LLM 评委检查训练标签</a> ⭐️ 7.8/10</li>
+<li><a href="#item-reading-5">LLM 推理的序贯停止规则</a> ⭐️ 7.8/10</li>
+<li><a href="#item-reading-6">仅含一个催化剂的催化 P 系统是计算完备的</a> ⭐️ 7.5/10</li>
+<li><a href="#item-reading-7">被抑制还是缺失？语言模型遗忘的统计检验</a> ⭐️ 7.5/10</li>
+<li><a href="#item-reading-8">结构化工具对小模型编码代理有多大帮助？一项代码定位的预注册规模研究</a> ⭐️ 7.5/10</li>
 </ol>
 <hr />
 <h2>本期值得读</h2>
 <p><a id="item-reading-1"></a></p>
-<h3><a href="https://shopify.engineering/treewalker">TreeWalker：避免跨行与跨树的重复计算</a> ⭐️ 8.6/10</h3>
-<p>Shopify 工程团队介绍 TreeWalker：它复用同一组相关行中固定特征的判断，并用行掩码和“未分裂”捷径复用跨树重复谓词。文章以配送日期预测为例，主张不改模型与训练即可降低批量评分延迟，并交代收益与边界。</p>
-<p>rss · Shopify Engineering · 12月2日 14:22 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 核心思路可迁移：配送预测中同一包裹的多个时间跨度固定了承运商与重量，TreeWalker 先把共享谓词做成掩码供多树复用，并用“未分裂”处理整组同向节点。文章还交代排序、掩码存储和小组开销，报告配送模型内部评分快 3.96×；但这是模型评分而非端到端延迟，小组或部分配置下可能不如全走或编译引擎。其价值在于看清收益来自分摊重复决策，却省不掉逐行输出，这一判断多年后仍适用于搜索和情景分析。</p>
-<p><strong>「什么时候再读」</strong> 当你要为同一查询、同一包裹或同一组 what-if 变体批量打分，并考虑复用共享特征时，可回来对照。注意文中的加速是特定硬件上的模型评分，不是服务端到端延迟。</p>
-<p><strong>标签</strong>: <code>#tree ensembles</code>, <code>#inference optimization</code>, <code>#performance engineering</code>, <code>#Rust</code>, <code>#partial evaluation</code></p>
+<h3><a href="https://arxiv.org/abs/2610.06851">基础模型可借训练数据中的线索进行推理</a> ⭐️ 8.1/10</h3>
+<p>这篇机器学习论文研究基础模型回复开头的 token 线索如何触发推理：固定“Okay”式起始线索可明显提升数学与代码表现，作者并用因果数据干预把普通词改造成推理线索，追溯其与训练数据的关联。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 摘要给出的证据很具体：固定“Okay”式起始线索把 Olmo-3-7B 的 MATH-500 pass@1 从 42% 提到 78%，而因果数据干预能把“chicken”变成有效推理线索，说明线索效应可追溯到训练数据，而非只是偶然提示。长期有用的是这种从数据分布解释模型行为的路径，以及拒答/顺从行为的延伸。仅见摘要，方法细节与基线仍待核验。</p>
+<p><strong>「什么时候再读」</strong> 当你调试基础模型的推理触发词、分析训练数据如何塑造拒答行为，或评估此类“线索—行为”因果主张时，可回看本文；目前只读到摘要，复现实验与方法细节需待全文。</p>
+<p><strong>标签</strong>: <code>#machine learning</code>, <code>#language-model reasoning</code>, <code>#training data</code>, <code>#model behavior</code>, <code>#AI safety</code></p>
 <hr />
 <p><a id="item-reading-2"></a></p>
-<h3><a href="https://arxiv.org/abs/2612.01609">征询偏好就能实现个性化吗？人机交互中 LLM 属性优先级的陈述与显示偏好</a> ⭐️ 8.2/10</h3>
-<p>论文用 PRISM Alignment 数据，比较 1,330 名用户陈述的 LLM 品质优先级与评分隐含优先级，检验前者能否预测新对话评分。结论是两者仅弱相关，陈述偏好在其实验任务上未超出群体默认。</p>
-<p>rss · arXiv — cs.CL · 12月2日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 摘要里最有用的是把“尊重用户明说的约束”和“预测用户会如何评分”分开：陈述优先级与评分隐含权重的平均秩相关仅 0.22；在 8,011 段对话、21 个 LLM 上，加入陈述偏好并未超过群体默认，用户既往评分也主要反映其评分宽严。它提醒做个性化界面时，应先用强默认做基线，并校准个人评分尺度；把说与做的不一致当作澄清契机，而不是覆盖用户选择。全文方法细节仍需核读。</p>
-<p><strong>「什么时候再读」</strong> 设计偏好设置、个性化排序或 LLM 评测，想用问卷答案直接驱动推荐时，可重读；尤其在缺用户级数据、需判断群体默认是否已足够时。注意结论限于 PRISM 的特定任务与模型。</p>
-<p><strong>标签</strong>: <code>#human-LLM interaction</code>, <code>#personalization</code>, <code>#preference elicitation</code>, <code>#LLM evaluation</code>, <code>#empirical study</code></p>
+<h3><a href="https://arxiv.org/abs/2612.03698">联网搜索 LLM API 中查询扇出的外部审计方法：派生查询、来源与可观测性</a> ⭐️ 8.0/10</h3>
+<p>本文提出通过公开 API 外部审计联网 LLM 的查询扇出，围绕七项原则设计可复现流程，并在四个系统上做配对实验；正文缺失或被截断，无法可靠评价，以下仅据摘要。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 摘要给出的具体证据有分量：2,015 条派生查询仅 9%与原始查询字面相同，同一执行中仅 13%逐字重现，192 组中有 18 组搜索决策翻转；提示语言对查询和来源的影响大于用户来源地。更长远看，七项原则、预注册式判定和可复现的配对设计，以及提出 API 应暴露的字段，比具体模型版本更耐用。但只有摘要，无法核查表格与完整论证。</p>
+<p><strong>「什么时候再读」</strong> 当你需要评估联网搜索 LLM 的查询改写、来源偏差或可审计性时，可回来参照其七项原则与实验设计；注意结论基于 2026 年的四个模型版本，且全文未提供。</p>
+<p><strong>标签</strong>: <code>#LLM search auditing</code>, <code>#query fan-out</code>, <code>#API observability</code>, <code>#reproducibility</code>, <code>#information retrieval</code></p>
 <hr />
 <p><a id="item-reading-3"></a></p>
-<h3><a href="https://arxiv.org/abs/2612.00254">LLM 防御评估报告了什么？越狱与提示注入防御论文审计</a> ⭐️ 8.1/10</h3>
-<p>作者审计 217 篇越狱与提示注入防御论文，检视其攻击成功率如何被测量。核心论点是：静态攻击、未经验证的判定器和缺少重复运行使评估难以比较，高引用论文在这些实践上也未见明显更好。</p>
-<p>rss · arXiv — cs.CL · 12月2日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 这篇审计把“攻击成功率如何测得”拆成可核查字段：覆盖高引用、随机 arXiv 与仅 Scopus 三组论文，量化静态攻击、判定器验证和重复运行等缺口，并对编码做二次模型复核与作者逐条核验。其持久价值在于提出九项报告清单并公开带证据的编码，可供作者、审稿人复用；但所给摘要未展开清单条目和局限，适用边界仍需读全文判断。</p>
-<p><strong>「什么时候再读」</strong> 当你设计、审稿或比较越狱/提示注入防御评估，需判断攻击成功率是否可信、报告是否满足部署要求时再读；也要留意其编码标准可能随攻击与模型生态变化而过时。</p>
-<p><strong>标签</strong>: <code>#LLM security</code>, <code>#evaluation methodology</code>, <code>#jailbreak defenses</code>, <code>#prompt injection</code>, <code>#research audit</code></p>
+<h3><a href="https://arxiv.org/abs/2601.14172">用分类器测量文本中的人类价值：判定规则、偏差与群体比较</a> ⭐️ 8.0/10</h3>
+<p>作者把测量新闻与政党宣言中施瓦茨价值观的文本分类器当作测量工具来检验：在 ValueEval'24 的 14,569 句专家标注上，句级宏 F1 调参并不能保证价值提及的计数与跨群体比较正确，判定规则本身就是仪器的一部分。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 具体发现支撑论点：默认阈值少计 39% 的价值提及，按宏 F1 调阈值则多计 28%；平均校准概率会压缩宣言与新闻的差异，按错误率校正又把差异放大约 3.9 倍；用各组自身标注校正能找回 86% 的显著语种差异，原始计数只有 49%。可迁移的洞见是把判定阈值与校正方式视为测量仪器的一部分，而非训练后的技术细节。局限是可见文本仅为摘要，实验设计与适用范围无法核实。</p>
+<p><strong>「什么时候再读」</strong> 打算用分类器或大模型给文本打标签、再据此比较媒体或群体的价值倾向时，回来核对阈值与校正方案；评审类似测量研究时也可重读。但结论限于 ValueEval'24 与 Gemma-2-9B 的设置。</p>
+<p><strong>标签</strong>: <code>#computational social science</code>, <code>#text classification</code>, <code>#measurement validity</code>, <code>#NLP evaluation</code>, <code>#human values</code></p>
 <hr />
 <p><a id="item-reading-4"></a></p>
-<h3><a href="https://www.bbc.com/news/articles/cmd61xv101yvo">青少年收钱散布关于避孕药的误导性说法</a> ⭐️ 8.0/10</h3>
-<p>BBC 调查发现，一家美国公司付费招募年轻网红，在 TikTok 和 Instagram 按脚本散布避孕药误导信息，且未标注广告。文章结合医生、患者和调查数据，讨论这类内容如何影响英国青少年避孕选择，以及平台审核的不对称。</p>
-<p>rss · Tildes · 12月2日 13:11 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 文章的价值在于把付费推广误导信息的链条写清楚：统一脚本、让视频指向 Claimedmoney.app、每月至少 500 美元报酬，以及创始人对责任和广告标注的回避；再以 Evert 的“假流产”说法、医生对撤退性出血的解释和患者案例说明错误如何影响现实。它还呈现 Ipsos 调查与平台算法压制辟谣内容的不对称，作为社交媒体健康虚假信息的长期案例仍有参考价值。</p>
-<p><strong>「什么时候再读」</strong> 当你需要判断短视频里的避孕信息是否可信，或研究平台如何审核健康类广告时，可回头读；但它是 2026 年的单一调查，英国数据和个案不能代表其他国家或全貌。</p>
-<p><strong>标签</strong>: <code>#misinformation</code>, <code>#reproductive health</code>, <code>#social media</code>, <code>#influencer economy</code>, <code>#investigative journalism</code></p>
+<h3><a href="https://arxiv.org/abs/2612.04322">评委看到什么，决定它测量什么：在可验证金融问答上用 LLM 评委检查训练标签</a> ⭐️ 7.8/10</h3>
+<p>本文以 19,269 道可由计算核验的金融问答为材料，配以构造错误答案，考察五个 LLM 评委所见信息如何改变测量的构念。核心论点是：评委的信息集应视为测量协议的一部分，重复性或一致性不足以证明测量效度。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 最值得读的是把“评委看到什么”当作实验变量：参考答案可见时，本意测问题确定性的题项也会区分正误答案，较大评委的归一化区分度达支持题的 94–99%；隐藏答案则消除成对区分。对全体一致的模型—参考答案分歧，四个评委评已验证参考答案时 AUROC 为 0.64–0.75，评模型答案时为 0.49–0.62。这组对照把重复性与效度分开，可长期用于检查 LLM 评审协议。</p>
+<p><strong>「什么时候再读」</strong> 当你要用 LLM 评委或模型一致性替代答案键，或要解释评审分数为何随可见信息变化时，可回来重读。注意本文判断仅依据摘要，金融问答场景也有限。</p>
+<p><strong>标签</strong>: <code>#LLM evaluation</code>, <code>#measurement validity</code>, <code>#model-as-judge</code>, <code>#financial QA</code>, <code>#benchmark reliability</code></p>
 <hr />
 <p><a id="item-reading-5"></a></p>
-<h3><a href="https://arxiv.org/abs/2612.01670">以构造获知：用状态被植入、隐藏或从未存在的模型校准模型状态测量工具</a> ⭐️ 8.0/10</h3>
-<p>论文用答案已知的构造模型检验可解释性工具：Qwen3-4B 网格游戏设隐藏扣分格，比较真实回避、仅口头厌恶、随机奖励和错误格子训练模型。核心论点是，自报、激活方向与权衡测试或受训练、提示伪影影响，一致不等于有效。</p>
-<p>rss · arXiv — cs.CL · 12月2日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 它把“工具一致”变成可检验的问题：在已知答案的模型中，提示里的一句指令对自报和单词回答的影响可达 9.5 个 logit，而训练回避或仅口头厌恶至多 2.4 个 logit；激活方向与权衡测试对随机奖励对照组的反应，和对隐藏回避模型一样强。这提醒评估者，一致可能来自共同的提示或训练伪影。短程重训使错误格子对照组也能同样回避，说明“快速学会”不能证明学到了哪种回避。摘要之外的实验细节无法核验，但“先查共同原因，再谈构念效度”的思路会长期有用。</p>
-<p><strong>「什么时候再读」</strong> 当你准备用自报、激活探针或权衡题判断模型偏好，或看到多个指标一致就打算下结论时，可回来重读。注意本文基于 2026 年提交的摘要，完整实验与统计细节尚未核验，外推需谨慎。</p>
-<p><strong>标签</strong>: <code>#model interpretability</code>, <code>#AI evaluation</code>, <code>#instrument validity</code>, <code>#experimental design</code>, <code>#machine learning</code></p>
+<h3><a href="https://arxiv.org/abs/2612.04034">LLM 推理的序贯停止规则</a> ⭐️ 7.8/10</h3>
+<p>论文把大模型长上下文推理解释为序贯证据累积：每个样本、词元或步骤都提供信息，何时停止应按统计检验而非固定预算或熵早停处理。作者用 e 过程构造停止规则，借 Ville 不等式在数据依赖时刻控制第一类错误。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 值得读的是它把推理停止从工程启发式提升为有有限样本错误控制的序贯检验：Beta 混合 e 过程与 Robbins 拼接下注 e 过程分别给出 O(√(n log n)) 和 O(√(n log log n)) 的边界，后者速率最优但非常数最优。自一致性只认证众数而非正确性，以及 PaTH 逐输入证书受上下文内依赖所限而留待解决，这些限定比 60 题中认证 59 题、其中一个众数错误的结果更耐久。</p>
+<p><strong>「什么时候再读」</strong> 当你需要为推理采样或早停设置可解释的错误控制规则，或想复核 e 过程与自一致性、PaTH 证书如何结合时再读；目前所给内容仅为摘要，完整证明与实验细节未能评估。</p>
+<p><strong>标签</strong>: <code>#sequential analysis</code>, <code>#LLM reasoning</code>, <code>#stopping rules</code>, <code>#e-processes</code>, <code>#statistical methodology</code></p>
 <hr />
 <p><a id="item-reading-6"></a></p>
-<h3><a href="https://arxiv.org/abs/2611.13006">视觉语言模型的答案在医学图像病灶被擦除后仍持续存在：一项配对反事实评估</a> ⭐️ 8.0/10</h3>
-<p>论文以配对反事实编辑检验医学视觉语言模型：擦除病灶、在别处做对照编辑后，模型仍常回答病灶存在。九款商用模型病灶图准确率约 83%—89%，擦除图上却仍有 41%—62%报告发现，提示高准确率未必代表真正依赖图像。</p>
-<p>rss · arXiv — cs.CL · 12月2日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 关键贡献是把“答案是否随图像证据变化”变成可测问题：同一病灶擦除与对照编辑的差异（ESG）能暴露图像无关作答。九款商用模型的擦除图仍频繁报告；MedScope-4B 在外部队列报告率 8.3%，低于参考模型的 31.5%—42.3%，但病灶图正确率也更低（47.6%对 74.1%）；专科医生认可的擦除子集上，九款 VLM 仍有 43.3%报告。这种反事实评估思路可迁移到其他 VLM。局限是此处仅见摘要，无法核查编辑质量与统计细节，作者也指出需超越结肠镜的未编辑配对。</p>
-<p><strong>「什么时候再读」</strong> 当你需要评估医学 VLM 是否真正使用图像、设计反事实测试，或判断其临床辅助价值时，可再读；若要把结论外推到结肠镜以外的未编辑图像，需记住作者认为证据仍不足，且模型迭代后应重测。</p>
-<p><strong>标签</strong>: <code>#medical imaging</code>, <code>#vision-language models</code>, <code>#counterfactual evaluation</code>, <code>#model robustness</code>, <code>#AI evaluation</code></p>
+<h3><a href="https://arxiv.org/abs/2612.04280">仅含一个催化剂的催化 P 系统是计算完备的</a> ⭐️ 7.5/10</h3>
+<p>本文讨论仅有一个膜、一个催化剂的催化 P 系统：在最大并行模式下，从停机计算取结果，能否生成所有递归可枚举的自然数向量。作者给出肯定答案，推翻“一个催化剂不够”的猜想，并称该催化剂数已最优。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 值得关注的是证明思路而非口号：用空计数器上会阻塞的递减模拟，配合 U→UV 使对象群体每步按自身规模增加计数，再用成对产生、延迟销毁的群体得到精确乘积，最后借 MRDP 定理推出完备性。摘要还指出停机问题不可判定、单催化剂为最优。若能核对全文，这些构造对理解无零测试的计算模拟很有长期价值；但所给材料仅为摘要，完整定义与证明尚不能评估。</p>
+<p><strong>「什么时候再读」</strong> 当你重读膜计算完备性或催化剂数量下界时，可回来看它如何用阻塞递减与延迟销毁构造乘积；注意目前仅凭摘要，证明细节仍需查全文。</p>
+<p><strong>标签</strong>: <code>#membrane computing</code>, <code>#P systems</code>, <code>#computational completeness</code>, <code>#undecidability</code>, <code>#theoretical computer science</code></p>
 <hr />
 <p><a id="item-reading-7"></a></p>
-<h3><a href="https://shopify.engineering/bfcm-skate-game">深入 Shopify 2026 年 BFCM 滑板游戏</a> ⭐️ 8.0/10</h3>
-<p>Shopify 工程博客转述 Daniel Beauchamp 在 X 上的拆解，复盘 2026 年 BFCM 期间把年度实时销售地球仪放进浏览器多人滑板游戏的过程，说明如何用 WebGPU、Rapier 物理与卡通渲染兼顾 4K 120fps、20MB 以内和移动端体验。</p>
-<p>rss · Shopify Engineering · 12月2日 16:22 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 值得读的是可落地的取舍：用 KTX2 避免 PNG 解码阻塞渲染线程并降低显存占用，以合并蒙皮网格和共享 billboard 着色器压低 draw call，再用 WebGPU 计算着色器按需渲染并缓存虚拟阴影瓦片，官方称桌面 0.1ms、移动端 1ms。自动跑多台手机的基准测试也提示性能优化应持续测量；这些从加载、绘制到阴影与测量的思路，数年后仍可迁移到其他浏览器 3D 项目。</p>
-<p><strong>「什么时候再读」</strong> 当你准备做浏览器 WebGPU 3D、移动端性能预算或虚拟阴影时，可回来对照它的取舍；但这是公司项目复盘，文中 r3f v10 alpha 与 WebGPU 渲染器的版本上下文会过时。</p>
-<p><strong>标签</strong>: <code>#webgpu</code>, <code>#browser-3d</code>, <code>#threejs</code>, <code>#performance-optimization</code>, <code>#game-development</code></p>
+<h3><a href="https://arxiv.org/abs/2611.40372">被抑制还是缺失？语言模型遗忘的统计检验</a> ⭐️ 7.5/10</h3>
+<p>论文关注语言模型“遗忘”后知识究竟是被抑制、可被少量微调恢复，还是已真正缺失；作者提出一种基于统计检验的审计方法，用少量遗忘事实微调模型，再统计其他遗忘事实的答对率，并以数据隐含的机会水平控制误报。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 最有价值的是把“答不出”与“知识已缺失”拆成可检验的统计问题：先用少量遗忘事实微调，再比较其他事实的答对率与数据隐含的机会水平，并用误报率约束审计。摘要还称，输出、内部表示和编辑三类审计构成严格层级，梯度遗忘先隐藏知识、后将其删除。当前仅见摘要，证明、实验细节和适用限制无法核对，应把它当作问题框架与审计设计的参考，而非已确证的结论。</p>
+<p><strong>「什么时候再读」</strong> 当你需要审计某个“已遗忘”模型、或设计可复现的遗忘评测时，可回到本文；若要判断其证明是否成立，则需先找到全文而非只看摘要。</p>
+<p><strong>标签</strong>: <code>#language-model-unlearning</code>, <code>#statistical-testing</code>, <code>#model-auditing</code>, <code>#privacy</code></p>
 <hr />
 <p><a id="item-reading-8"></a></p>
-<h3><a href="https://arxiv.org/abs/2612.02436">当预算强制失效：强制“Wait”延长在 token 上限之外增益有限，且受逐次运行噪声影响</a> ⭐️ 7.8/10</h3>
-<p>本文摘要检验推理模型中的预算强制：在 token 上限之外强制追加“Wait”能否提升准确率。作者用大规模生成答案与对 s1 公开输出的重分析，主张延长增益很小，单次运行噪声却易制造误导性提升。正文缺失或被截断，无法可靠评价。</p>
-<p>rss · arXiv — cs.CL · 12月2日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 值得读的是它把“延长思考”拆成效应与噪声：在 s1-32B 的 150 题、四次运行中，四次强制 Wait 仅改变 +0.67 分（95% CI 跨零），却多耗 28% token；公开文件里的头条提升也只相当于 30 题中 2 题（精确 p=0.50）。这种对单次评测的警示可长期复用。局限是现有文本仅为摘要，无法核查完整方法、数据及未复现基线的细节。</p>
-<p><strong>「什么时候再读」</strong> 当你需要解释单次评测波动、设计复现实验，或团队仍把强制“Wait”当作稳定增益时，可回来读；注意现有文本只有摘要，无法核查完整方法与数据。</p>
-<p><strong>标签</strong>: <code>#reasoning models</code>, <code>#evaluation methodology</code>, <code>#budget forcing</code>, <code>#replication</code>, <code>#statistical noise</code></p>
-<hr />
-<p><a id="item-reading-9"></a></p>
-<h3><a href="https://theconversation.com/how-language-teaching-became-a-political-battleground-in-sweden-296539">瑞典的语言教学如何成为政治战场</a> ⭐️ 7.7/10</h3>
-<p>文章讨论瑞典母语教学如何成为移民政治争议：2025 年调查未发现母语课损害融合或瑞典语，反而见学业收益，但政策仍把移民语言视为风险、把欧洲语言视为资产。</p>
-<p>rss · Tildes · 12月2日 16:11 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 它把政策争论拆成可检验的问题：2025 年调查只问母语课是否造成伤害，结论是没有，且参与者学业表现更好；文章还以 47 项研究的元分析和索马里语—瑞典语阅读研究说明语言能力可相互支撑。最有长期价值的是“汇率”视角——同样是外语，现代外语可换大学申请加分，母语课却不能，揭示证据之外的制度偏见。作者也承认词汇迁移较弱、教学质量与机会不均等问题。</p>
-<p><strong>「什么时候再读」</strong> 当你需要讨论双语教育、移民融合或语言政策中的证据与政治偏差时，可重读；但文中立法与政府更迭信息停留在 2026 年，具体政策进展需另行核对。</p>
-<p><strong>标签</strong>: <code>#language policy</code>, <code>#bilingual education</code>, <code>#Sweden</code>, <code>#immigration politics</code>, <code>#education research</code></p>
-<hr />
-<p><a id="item-reading-10"></a></p>
-<h3><a href="https://arxiv.org/abs/2612.02380">被同样地教，被同样地评分：为什么更好的模型犯同样的错误</a> ⭐️ 7.6/10</h3>
-<p>这篇文章讨论：前沿模型共享的错误与排名，常来自有误的答案键、教师模型和评分者，而非模型本身；作者用 MMLU 争议题、奖励模型和评审实验支持这一论点。目前仅见摘要，正文缺失或被截断，无法可靠评价。</p>
-<p>rss · arXiv — cs.CL · 12月2日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 值得读的是它把“模型共同错误”追到评测链条的三处：答案键、教师与评分者。摘要给出 63 道 MMLU 争议题、142 个奖励模型仅相当于 2.6 个独立模型，以及回避评分把与人类排序的秩相关从 0.19 提高到 0.69，提供了可迁移的审查视角；多年后仍可用来质疑基准和评审结论。但仅见摘要，方法、适用边界与“一条定律”的证据强度无法核实。</p>
-<p><strong>「什么时候再读」</strong> 准备引用基准排名、训练奖励模型或设计 LLM 评审时，可回来核对答案键、教师误差传递与评分者偏袒。注意本文仅有摘要，无法据此判断实验细节是否支持结论。</p>
-<p><strong>标签</strong>: <code>#evaluation</code>, <code>#machine learning</code>, <code>#reward models</code>, <code>#LLM judges</code>, <code>#benchmark validity</code></p>
-<hr />
-<p><a id="item-reading-11"></a></p>
-<h3><a href="https://arxiv.org/abs/2611.35185">WER 里有什么？Whisper 苏丹阿拉伯语的可复现评估</a> ⭐️ 7.6/10</h3>
-<p>目前仅见摘要，正文缺失或被截断，无法可靠评价。文章以苏丹阿拉伯语为例重新评估 Whisper 的 WER，核心论点是文本归一化、解码设置与数据切分若未完整报告，跨研究 WER 就难以比较，拼写规范与语料错配会显著改变结论。</p>
-<p>rss · arXiv — cs.CL · 12月2日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 摘要给出了可检验的具体线索：独立复跑公开检查点得到 67.38 对 67.7 的 WER；阿拉伯文正字归一化使跨语料 WER 下降 10.8–12.7 点（微调模型），零样本模型仅降 4.9–7.1 点，说明部分误差来自拼写约定；某常用语料镜像 3547 行中仅 85 行对齐，提醒数据卫生。作者还提供切分、归一化器、评分代码与对齐检查器，并整理成低资源方言 ASR 评测清单，这些方法多年后仍可复用。但当前仅见摘要，无法核验完整实验设置、统计显著性与局限。</p>
-<p><strong>「什么时候再读」</strong> 当你需要比较不同方言 ASR 的 WER、核查公开语料镜像是否对齐，或为低资源评测设计归一化与切分时，可回来核对；但全文未提供，细节仍需查论文。</p>
-<p><strong>标签</strong>: <code>#speech recognition</code>, <code>#reproducibility</code>, <code>#dialectal Arabic</code>, <code>#evaluation methodology</code>, <code>#Whisper</code></p>
-<hr />
-<p><a id="item-reading-12"></a></p>
-<h3><a href="https://arxiv.org/abs/2612.00380">大语言模型知道自己见过什么吗？</a> ⭐️ 7.5/10</h3>
-<p>这篇 arXiv 预印本摘要询问：语言模型觉得某条事实“熟悉”，是否等于它已学会该事实？作者在四个训练阶段测试 OLMo 2 13B，并用虚构事实继续预训练两个模型，发现熟悉度评分与预训练文本中是否有相关陈述、以及模型能否答出答案并不一致。</p>
-<p>rss · arXiv — cs.CL · 12月2日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 摘要提供了一个清晰对照：保持人名共现不变，只增加虚构事实的陈述次数，Olmo 3.1 32B 从 10% 升到 86%，Qwen3.8-27B 从 18% 升到 72%；但被陈述 256 次的事实仍可能得到与从未陈述相近的熟悉度。模型在四选一接近随机，却能把自己的无辅助答案匹配到正确选项，说明熟悉度检查会漏掉它已能产出的知识。这对“该信任还是该检索”的系统设计有长期参考价值。局限是仅有摘要，无法核对方法、统计与稳健性。</p>
-<p><strong>「什么时候再读」</strong> 当你设计让模型自评“是否见过/是否可信”的检索、审核或知识探针流程时，可回来重读；若要把熟悉度当作触发检索的信号，也应先核对全文的方法与边界。当前仅见摘要，复现细节需查全文。</p>
-<p><strong>标签</strong>: <code>#LLMs</code>, <code>#factual recall</code>, <code>#model evaluation</code>, <code>#pretraining</code>, <code>#epistemic uncertainty</code></p>
-<hr />
-<p><a id="item-reading-13"></a></p>
-<h3><a href="https://arxiv.org/abs/2612.01164">可恢复性不等于规则学习：语音自监督模型音系探针的诊断框架</a> ⭐️ 7.5/10</h3>
-<p>这篇预印本以阿萨姆语 ATR 元音和谐为案例，检验四个冻结语音自监督模型，论证探针的高可恢复性不能证明模型学到了能产的音系规则。作者提出区分声学可恢复、表层元音重构与过程级编码的诊断框架。正文缺失或被截断，无法可靠评价。</p>
-<p>rss · arXiv — cs.CL · 12月2日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 为什么值得读：它的核心提醒有长期方法价值：单个元音的 ATR 类别即使能被高准确率解码，甚至可由相邻元音重构目标，也不等于模型掌握了和谐过程；目标元音遮蔽、无目标符号分类器、方向不对称和人声到 TTS 的迁移等对照，展示如何把“可恢复”与“会规则”分开检验，多年后设计探针仍可借用。局限是仅见摘要，无法核验全文设计、统计与复现细节。</p>
-<p><strong>「什么时候再读」</strong> 如果你正在设计或审阅音系探针实验，尤其想用探针准确率推断模型是否学会规则，可回来对照其诊断清单；但要记得目前只读到 2026 年预印本摘要，全文与审稿状态未核实。</p>
-<p><strong>标签</strong>: <code>#phonology</code>, <code>#speech-self-supervised-learning</code>, <code>#probing-methods</code>, <code>#interpretability</code>, <code>#ATR-harmony</code></p>
+<h3><a href="https://arxiv.org/abs/2610.33958">结构化工具对小模型编码代理有多大帮助？一项代码定位的预注册规模研究</a> ⭐️ 7.5/10</h3>
+<p>这项预注册研究在 500 个保留任务上检验代码图谱和嵌入工具如何影响编码代理的代码定位。九款 0.6B 至 32B 开源模型与安慰剂对照显示，工具主要帮助较小模型，因为工具更常把相关代码展示出来。</p>
+<p>rss · arXiv — cs.CL · 12月3日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 值得读的是它把“工具是否有用”拆成暴露与转化：4B 带工具并未如预注册假设那样追平 32B；嵌入索引而非代码图谱带来主要增益，且增益在模型发布后创建的任务、shell harness、思考模式和 FP8 服务下仍复现。更耐久的观点是，工具主要让相关代码更常出现，而小模型把展示答案转成正确提交的比例更低。局限是这里只有摘要，无法核验方法、统计校正与完整限制，结论应保留条件性。</p>
+<p><strong>「什么时候再读」</strong> 当你考虑给小型编码代理加检索或代码图谱工具时，可回来核对“暴露与转化”的区分；若需要复现实验或判断统计稳健性，应等全文，本文仅据摘要。</p>
+<p><strong>标签</strong>: <code>#code localization</code>, <code>#coding agents</code>, <code>#pre-registered study</code>, <code>#LLM evaluation</code>, <code>#tool use</code></p>
 <hr /></article></main><footer>这是候选阅读清单，模型推荐仅供参考。收录由我自己决定。<br>由 <a href="https://github.com/Thysrael/Horizon">Horizon</a> 整理 · <a href="https://github.com/fullstackjam/horizon">源码与订阅配置</a></footer></div></body></html>
