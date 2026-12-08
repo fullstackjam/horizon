@@ -25,7 +25,7 @@ uv run horizon --config data/reading.json --hours 24  # Local digest run (needs 
 ## Critical invariants
 
 - **Never re-add `schedule:` to `.github/workflows/horizon.yml`**: Daily execution is triggered externally via `cron-job.org` (`workflow_dispatch`). Adding GitHub Actions `schedule` causes duplicate daily runs and truncates the collection window.
-- **Preserve published URLs & history**: `gh-pages` holds past `summaries/horizon-YYYY-MM-DD-zh.md` files and `last-run.json`. Keep the `horizon-YYYY-MM-DD-zh.md` naming format; when no articles reach the `7.5` threshold, keep the previously published list intact.
+- **Preserve published URLs & history**: `gh-pages` holds past `summaries/horizon-YYYY-MM-DD-zh.md` files and `last-run.json`. Keep the `horizon-YYYY-MM-DD-zh.md` naming format; when no articles reach the `7.0` threshold, keep the previously published list intact.
 - **Keep full article text private**: Public pages publish only short summaries, reasons, and source links—never full scraped article bodies or personal Notion items.
 - **No secrets in repo**: Never commit `.env`, `DEEPSEEK_API_KEY`, Playwright cookies, or the `cron-job.org` GitHub token.
 

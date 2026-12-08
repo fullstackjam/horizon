@@ -246,12 +246,12 @@ def test_profile_without_threshold_rejects_failed_analysis() -> None:
 
 
 @pytest.mark.parametrize("scores,expected", [
-    ([5.0, 7.0, 3.0, 6.0, 4.0, 2.0], []),
-    ([7.4, 7.5, 7.6], [7.6, 7.5]),
-    ([9.1, 8.2, 7.6, 7.8, 9.4, 8.8], [9.4, 9.1, 8.8, 8.2, 7.8]),
+    ([5.0, 7.0, 3.0, 6.0, 4.0, 2.0], [7.0]),
+    ([7.4, 7.5, 7.6], [7.6, 7.5, 7.4]),
+    ([9.1, 8.2, 7.6, 7.8, 9.4, 8.8], [9.4, 9.1, 8.8, 8.2, 7.8, 7.6]),
     ([8.0, 7.7], [8.0, 7.7]),
 ])
-def test_reading_config_selects_up_to_five_above_baseline_without_category_caps(scores, expected) -> None:
+def test_reading_config_selects_all_at_or_above_7_without_caps_for_blogs(scores, expected) -> None:
     config = Config.model_validate_json(
         (Path(__file__).resolve().parents[1] / "data/reading.json").read_text()
     )
@@ -489,3 +489,37 @@ def test_run_balances_after_twitter_reanalysis(tmp_path, monkeypatch) -> None:
     asyncio.run(orchestrator.run())
 
     assert enriched_ids == ["second"]
+
+
+def test_reading_config_caps_arxiv_at_three_per_run() -> None:
+    root = Path(__file__).resolve().parents[1]
+    config = Config.model_validate_json((root / "data/reading.json").read_text())
+    arxiv_sources = [
+        source for source in config.sources.rss if "arxiv.org" in str(source.url)
+    ]
+    assert arxiv_sources and all(source.category == "arxiv" for source in arxiv_sources)
+
+    orchestrator = make_orchestrator(config.digest)
+    orchestrator.config = config
+    orchestrator.profiles = ProfileRegistry.load(root / "profiles", "reading")
+    items = [
+        make_item(f"arxiv-{index}", score, "arxiv", profile="reading")
+        for index, score in enumerate([8.4, 8.2, 8.0, 7.8, 7.6])
+    ] + [
+        make_item(f"blog-{index}", score, "engineering", profile="reading")
+        for index, score in enumerate([7.3, 7.1, 6.9])
+    ]
+
+    result = asyncio.run(orchestrator.filter_items(items, log=False))
+
+    selected = [item.id for item in result.items]
+    assert [item_id for item_id in selected if item_id.startswith("arxiv")] == [
+        "arxiv-0",
+        "arxiv-1",
+        "arxiv-2",
+    ]
+    # Non-arXiv sources stay unlimited; 6.9 is below the 7.0 threshold.
+    assert [item_id for item_id in selected if item_id.startswith("blog")] == [
+        "blog-0",
+        "blog-1",
+    ]
