@@ -386,7 +386,7 @@
       {
         "name": "arXiv — cs.CL",
         "url": "https://rss.arxiv.org/rss/cs.CL",
-        "category": "engineering",
+        "category": "arxiv",
         "profile": "reading",
         "content_extractor": "trafilatura"
       },
@@ -428,7 +428,7 @@
     "default_profile": "reading",
     "profile_settings": {
       "reading": {
-        "threshold": 7.5,
+        "threshold": 7.0,
         "topic_dedup": false
       }
     }
@@ -436,7 +436,16 @@
   "digest": {
     "profile_order": [
       "reading"
-    ]
+    ],
+    "category_groups": {
+      "arxiv": {
+        "name": "arXiv cs.CL",
+        "limit": 3,
+        "categories": [
+          "arxiv"
+        ]
+      }
+    }
   },
   "display": {
     "icon_style": "ascii"
