@@ -3,95 +3,104 @@
 <title>给自己留一点阅读时间 · Jam's Reading List</title><meta name="description" content="一些值得认真读，也值得以后重读的文章。">
 <link rel="stylesheet" href="/style.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='56'%3E📖%3C/text%3E%3C/svg%3E"></head>
 <body><div class="wrap"><header class="brand"><a class="wordmark" href="/">Jam's Reading List</a><a class="small" href="/archive/">往期清单 ↗</a></header>
-<main><p class="eyebrow">本期候选 · 2026-12-09</p><h1>给自己留一点阅读时间</h1>
+<main><p class="eyebrow">本期候选 · 2026-12-10</p><h1>给自己留一点阅读时间</h1>
 <p class="intro">一些值得认真读，也值得以后重读的文章。先看看推荐理由，再决定打开原文、读一读，或者收进自己的阅读清单。</p>
 <article><blockquote>
-<p>从 406 篇候选中选出 9 篇值得读的文章。</p>
+<p>从 231 篇候选中选出 10 篇值得读的文章。</p>
 </blockquote>
 <hr />
 <p><strong>本期值得读</strong></p>
 <ol>
-<li><a href="#item-reading-1">距黑五 90 天：用 Rust 重写 Shopify 店铺渲染器</a> ⭐️ 9.2/10</li>
-<li><a href="#item-reading-2">OpenRouter 2026 年 AI 价格与用量趋势</a> ⭐️ 8.3/10</li>
-<li><a href="#item-reading-3">遵守权限的 AI 助手，仍可能泄露过多信息</a> ⭐️ 8.2/10</li>
-<li><a href="#item-reading-4">一群不守规矩的机器人！生成式 AI 聊天机器人服务遵守 robots.txt 的蜜罐审计</a> ⭐️ 8.2/10</li>
-<li><a href="#item-reading-5">当言语化不等于内省：内部状态报告的因果测试</a> ⭐️ 8.2/10</li>
-<li><a href="#item-reading-6">从 PDF 钻井报告到可信数据库：以传感器记录和工程师标注分阶段评估本地语言模型</a> ⭐️ 8.1/10</li>
-<li><a href="#item-reading-7">“叛逆装罐”（Rebel Canning）无视食品保存规则，可能致命</a> ⭐️ 8.0/10</li>
-<li><a href="#item-reading-8">我们的 PR 每 45 天翻一番：代码评审如何跟上</a> ⭐️ 7.9/10</li>
-<li><a href="#item-reading-9">松绑智能体运行框架</a> ⭐️ 7.2/10</li>
+<li><a href="#item-reading-1">赛博格蟑螂的崛起</a> ⭐️ 8.6/10</li>
+<li><a href="#item-reading-2">G 计划：避免永久性的技术封建主义</a> ⭐️ 8.2/10</li>
+<li><a href="#item-reading-3">Theta：神经网络的首个基础模型</a> ⭐️ 8.2/10</li>
+<li><a href="#item-reading-4">MedGemma 2 的医疗增益有多稳健？一项独立、考虑数据污染的基座模型对照审计</a> ⭐️ 8.2/10</li>
+<li><a href="#item-reading-5">Certunda：用认证舍入实现跨独立实现的 LLM 推理位级一致</a> ⭐️ 8.2/10</li>
+<li><a href="#item-reading-6">环境记录作为临床文书的造影剂</a> ⭐️ 8.1/10</li>
+<li><a href="#item-reading-7">开源新版安全审计技能：源于我们找到和漏掉的漏洞</a> ⭐️ 8.0/10</li>
+<li><a href="#item-reading-8">来做一台特雷门琴</a> ⭐️ 8.0/10</li>
+<li><a href="#item-reading-9">我用 50 万张照片测试 Immich：到底有多好用？</a> ⭐️ 8.0/10</li>
+<li><a href="#item-reading-10">RTFB：加州法案 AB 1 与 SB 27</a> ⭐️ 7.8/10</li>
 </ol>
 <hr />
 <h2>本期值得读</h2>
 <p><a id="item-reading-1"></a></p>
-<h3><a href="https://shopify.engineering/rust">距黑五 90 天：用 Rust 重写 Shopify 店铺渲染器</a> ⭐️ 9.2/10</h3>
-<p>Shopify 工程团队复盘：如何在 90 天内用 Rust 重写店铺渲染器。核心论点不是 AI 自动写代码，而是先建立 JSON 规格、代码检查和生产镜像验证的闭环，再让代理并行补齐行为，才敢在黑五前切换。</p>
-<p>rss · Shopify Engineering · 12月8日 13:57 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 文章最有用的是把“重写”拆成可验证的工程问题：JSON 规格把请求与预期响应固化成可审计的本地测试，known_failure 标记像棘轮一样防止回退；类型化请求阶段让漏声明输入直接编译失败；生产镜像和负载测试则暴露规格没覆盖的熔断器、连接池问题。即便具体数字会过时，这种验证闭环与用架构减少代理犯错空间的思路仍可复用。作为第一方成功叙事，它对失败与代价着墨较少。</p>
-<p><strong>「什么时候再读」</strong> 当你准备迁移或重写历史行为庞杂的生产系统，或想用 AI 代理加速时，可回来重读规格闭环、类型化边界与影子流量。注意这是 Shopify 第一方复盘，性能数字与黑五语境需另行判断。</p>
-<p><strong>标签</strong>: <code>#software engineering</code>, <code>#Rust</code>, <code>#distributed systems</code>, <code>#AI-assisted development</code>, <code>#system rewrites</code></p>
+<h3><a href="https://www.newyorker.com/science/elements/the-rise-of-the-cyborg-cockroaches">赛博格蟑螂的崛起</a> ⭐️ 8.6/10</h3>
+<p>《纽约客》走访新加坡和澳大利亚的实验室，讲述研究人员把蟑螂改造成可远程操控的半机械昆虫，用于灾后搜救；报道既展示工程进展，也追问其在废墟中的实际限制与操控生命的伦理争议。</p>
+<p>rss · Tildes · 12月9日 22:08 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 作者不只写猎奇装置：从蟑螂神经接线、背包供电，到缅甸地震后未找到幸存者、澳大利亚废墟实验里二十分钟耗尽电池，都让“搜救”停留在有限试验阶段。救援专家对铲子、泥浆和失控无人机的怀疑，以及哲学家区分“训练”与“控制”、对剪触角的担忧，保留了技术乐观之外的伦理张力。这些具体限制多年后仍可用来判断生物机器人叙事。</p>
+<p><strong>「什么时候再读」</strong> 当你再看到“生物机器人将改变救灾”的宣传，或需要评估昆虫实验的动物福利边界时，可回读这篇；文中澳大利亚试验和缅甸部署也提醒其时效性。</p>
+<p><strong>标签</strong>: <code>#biorobotics</code>, <code>#insect welfare</code>, <code>#disaster response</code>, <code>#technology ethics</code>, <code>#science reporting</code></p>
 <hr />
 <p><a id="item-reading-2"></a></p>
-<h3><a href="https://openrouter.ai/state-of-ai/2026">OpenRouter 2026 年 AI 价格与用量趋势</a> ⭐️ 8.3/10</h3>
-<p>OpenRouter 根据其平台 2025 年 12 月至 2026 年 11 月的数据，说明 token 用量激增、智能体工作负载、缓存、开源权重模型份额变化与推理价格下降。核心论点是有效价格下降主要来自流量结构变化，而不是单纯的价格战。</p>
-<p>rss · Tildes · 12月8日 20:23 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 报告把平台均价下降 84% 拆为缓存、开源模型迁移、输入与输出结构变化和新模型降价，给出比“价格战”更可复用的推理成本分析框架；智能体请求的形态、缓存率变化与路由激励也有具体数据。局限是数据来自 OpenRouter 自身，精确数字无法独立核验，且带平台宣传色彩。</p>
-<p><strong>「什么时候再读」</strong> 当你需要判断推理成本下降的来源、评估智能体缓存或开源模型采购时，可回来查这份 2026 年平台快照；但它是 OpenRouter 的自报数据，且价格与份额只代表该平台，会很快过时。</p>
-<p><strong>标签</strong>: <code>#AI economics</code>, <code>#agentic AI</code>, <code>#token pricing</code>, <code>#platform data</code>, <code>#inference marketplace</code></p>
+<h3><a href="https://blog.landeconomics.org/p/plan-g-avoiding-permanent-techno">G 计划：避免永久性的技术封建主义</a> ⭐️ 8.2/10</h3>
+<p>对齐成功后收益归谁？作者指出，A 计划用算力与机器人许可收入发放公民分红，却未处理土地和自然资源租金，可能让少数人永久掌控稀缺资产，因而提出征收土地价值税与资源税、以平等分红返还的 G 计划。</p>
+<p>rss · Tildes · 12月9日 23:10 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 文章最有力之处，是把“对齐成功之后”的经济分配写进安全方案：它用 Baumol 效应和生产要素份额说明，自动化和资本也会贬值，最后沉淀为土地与自然资源租金。作者借用挪威的资源分红和监管租金经验，拆解 A 计划许可拍卖与公民分红的漏洞，并把太空资源纳入同一逻辑。即便读者不接受乔治主义，这套关于稀缺性、租金归属和制度激励的推理仍值得多年后回看。</p>
+<p><strong>「什么时候再读」</strong> 当你评估 AI 治理方案，或思考自动化时代税基如何从劳动和资本转向土地与资源时，可回来读。文章以 2026 年前后的 AI 安全辩论为背景，结论依赖变革性 AI 的前提。</p>
+<p><strong>标签</strong>: <code>#AI governance</code>, <code>#Georgism</code>, <code>#land value tax</code>, <code>#automation</code>, <code>#economic policy</code></p>
 <hr />
 <p><a id="item-reading-3"></a></p>
-<h3><a href="https://www.csoonline.com/article/4257456/your-ai-assistant-can-respect-permissions-and-still-reveal-too-much.html">遵守权限的 AI 助手，仍可能泄露过多信息</a> ⭐️ 8.2/10</h3>
-<p>CSO Online 的文章讨论企业 AI 助手的非显性风险：即使只读取用户有权限访问的文件，它仍可能通过关联与推断，把薪资总额还原为个人薪酬，或把待定人力方案说成既定决定。作者主张按角色测试输出。</p>
-<p>rss · CSO Online · 12月8日 09:02 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 文章用薪资总额从 4 万美元增至 4.8 万美元的例子说明：预算负责人只需知道新增招聘获批，但助手一并列出新员工姓名，就泄露了个人薪酬；若同期还有加薪，助手还可能归因错误。这种把“权限合规”与“答案该说多少”分开的推理，以及让财务、HR、安全按角色标出“有用细节变成披露”的位置，多年后仍可用于审查新的 AI 工作流。</p>
-<p><strong>「什么时候再读」</strong> 当你准备在财务、人力等岗位试点会汇总多份文件的 AI 助手，或复核已有助手是否会拼出个人薪酬和未决决定时，可重读这篇。它偏重部署评审，不提供具体产品配置步骤。</p>
-<p><strong>标签</strong>: <code>#AI governance</code>, <code>#privacy</code>, <code>#enterprise security</code>, <code>#inference risk</code>, <code>#access control</code></p>
+<h3><a href="https://weightspacelabs.ai/theta/">Theta：神经网络的首个基础模型</a> ⭐️ 8.2/10</h3>
+<p>Weight Space Labs 的技术报告介绍 Theta：一个 3B 参数权重自编码器，将模型权重切成 256 个权重组成的 token，编码为可重建、可精修的潜空间。作者主张权重本身可成为基础模型的数据模态。</p>
+<p>rss · Tildes · 12月9日 18:45 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 值得读的是它把“权重即数据”落到工程细节：256 权重 token 的取舍、用层名与形状的 LAPE 处理数千种命名、从 320 万模型筛到 5 万的评分流程，以及 KL 项提升潜空间平滑度的消融。潜空间优化在 CIFAR-10 CNN 上 2822 步、以 2.8 倍更少步数快于 Adam，并与 NiNo 对比。作者承认评测集中在小型网络，BatchNorm 需重估统计量，其他领域留待后续；这些限制让报告更像可检验的起点。</p>
+<p><strong>「什么时候再读」</strong> 当你需要判断权重空间方法能否用于自己的模型压缩或微调实验时，可回看 token 设计与 KL 消融；但结论主要来自小型视觉网络，且这是 2026 年的公司发布，规模与领域覆盖仍有限。</p>
+<p><strong>标签</strong>: <code>#weight-space learning</code>, <code>#neural network weights</code>, <code>#foundation models</code>, <code>#model compression</code>, <code>#research report</code></p>
 <hr />
 <p><a id="item-reading-4"></a></p>
-<h3><a href="https://arxiv.org/abs/2612.05667">一群不守规矩的机器人！生成式 AI 聊天机器人服务遵守 robots.txt 的蜜罐审计</a> ⭐️ 8.2/10</h3>
-<p>论文用蜜罐审计六家生成式 AI 聊天机器人服务：24 个合成档案、四种 robots.txt 设置，经 API 连续探测 120 天并比对服务器日志。核心发现是，许可与撤回的反应不对称：同意较易生效，撤回后已索引内容的检索几乎不变。</p>
-<p>rss · arXiv — cs.CL · 12月8日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 最值得读的是把“同意”拆成授予与撤回两个时点，并用服务器日志解释机制：读取 robots.txt 的代理往往不是实际抓取内容的代理，因此撤回许可后检索几乎不变。这个不对称把治理负担压给内容生产者，也提示合规检查不能只看发布时的许可。蜜罐审计设计（多档案、多设置、长周期、日志对照）有复用价值。不过目前只读到摘要，样本仅六家，具体限制与稳健性仍需看全文。</p>
-<p><strong>「什么时候再读」</strong> 当你需要评估某个爬虫或 AI 检索服务是否真正尊重撤回许可，或设计自己的 robots.txt 合规审计时，可再读。注意它只覆盖六家服务、120 天，结论不宜直接外推到所有生成式 AI 产品。</p>
-<p><strong>标签</strong>: <code>#robots.txt</code>, <code>#AI governance</code>, <code>#web crawling</code>, <code>#audit study</code>, <code>#consent</code></p>
+<h3><a href="https://arxiv.org/abs/2612.12130">MedGemma 2 的医疗增益有多稳健？一项独立、考虑数据污染的基座模型对照审计</a> ⭐️ 8.2/10</h3>
+<p>这篇 arXiv 预印本独立审计 MedGemma 2 相对 Gemma 4 的医疗基准增益：作者以同架构基座作对照，并预先设定假设；MedQA 提升可复现，但依赖评测协议，且未在 26B 模型上出现。正文缺失或被截断，无法可靠评价；以下仅据摘要。</p>
+<p>rss · arXiv — cs.CL · 12月9日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 摘要最有用的是对照与扰动设计：用同架构、同分词器和同对话模板的基座模型作参照，再把“None of the other answers”作为答案层扰动，优势升至 +19.7；探针未发现逐题记忆，却漏掉背答案，阳性对照暴露了这一盲区。贪心解码令思考模式崩塌，4,096 token 预算又使 MedXpertQA 优势反转，提醒基准结论高度依赖协议。这些检查多年后做医疗模型审计仍可复用；但仅见摘要，实验细节无法核实。</p>
+<p><strong>「什么时候再读」</strong> 当你需要评审医疗模型的基准提升，或设计污染审计与解码协议时，可回来核对它的对照与扰动思路；但本文只有摘要可读，具体实验设置需另找全文确认。</p>
+<p><strong>标签</strong>: <code>#model evaluation</code>, <code>#medical AI</code>, <code>#contamination auditing</code>, <code>#benchmark reproducibility</code></p>
 <hr />
 <p><a id="item-reading-5"></a></p>
-<h3><a href="https://arxiv.org/abs/2612.07921">当言语化不等于内省：内部状态报告的因果测试</a> ⭐️ 8.2/10</h3>
-<p>这篇论文检验语言模型报告被编辑内部状态时，究竟是真正内省，还是依据输入线索重建概念方向；作者主张，高报告准确率本身不足以证明内省，需用去相关干预和因果消融来检验。</p>
-<p>rss · arXiv — cs.CL · 12月8日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 值得读的是它把“能说出来”与“真知道”拆开：在相关训练下，GPT-2、Qwen2-0.5B-Instruct 和 Llama-3.1-8B-Instruct 都近乎完美，但提示内容与编辑方向冲突时，方向跟随准确率降到 0%，方向跟随指数为 -1.0；消融编辑方向也不影响报告，说明学到的通道并非因果。Llama 还将留出概念塌缩到邻近训练概念。这套检验思路对评估模型自述有长期参考价值；目前仅有摘要，完整实验与局限尚不能核对。</p>
-<p><strong>「什么时候再读」</strong> 当你需要判断模型自述是否可信，或设计内省、可解释性评测时，可回看这篇；目前只能依据摘要，复现前应核对全文的实验设置、基线和作者自述的局限。</p>
-<p><strong>标签</strong>: <code>#AI interpretability</code>, <code>#language models</code>, <code>#introspection</code>, <code>#causal inference</code>, <code>#evaluation methodology</code></p>
+<h3><a href="https://arxiv.org/abs/2612.12468">Certunda：用认证舍入实现跨独立实现的 LLM 推理位级一致</a> ⭐️ 8.2/10</h3>
+<p>文章针对 LLM 推理跨实现位级不一致，提出“认证舍入”：保留快速张量核心运算，证明多数 FP32 输出正确舍入，仅重算少数；作者称 Llama-3.1-8B 在 H100 与 MI300X 上得到相同比特，线性层仅 2–8% 需重算。</p>
+<p>rss · arXiv — cs.CL · 12月9日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 最有价值的洞见是把“可复现”从统一内核改为规定正确舍入结果：证明多数输出无需重算，只对少数可疑值回退，从而把一致性与具体批处理、并行度和 GPU 解耦。文中还给出整数 base-2 running maximum 使 FlashAttention 的 BF16 概率不随 tiling 变化，并量化 2–8% 重算率及 1.6–2.2 倍小批量开销；这些权衡多年后仍可作为位级可复现系统设计的参照。</p>
+<p><strong>「什么时候再读」</strong> 当你要审计跨厂商 GPU 的推理一致性，或追查 RL rollout 重评分中的对数概率差异时可回看；但结论基于 Llama-3.1-8B 和特定硬件，换模型需重验。</p>
+<p><strong>标签</strong>: <code>#numerical-reproducibility</code>, <code>#llm-inference</code>, <code>#floating-point</code>, <code>#hardware-heterogeneity</code>, <code>#certified-computation</code></p>
 <hr />
 <p><a id="item-reading-6"></a></p>
-<h3><a href="https://arxiv.org/abs/2612.09022">从 PDF 钻井报告到可信数据库：以传感器记录和工程师标注分阶段评估本地语言模型</a> ⭐️ 8.1/10</h3>
-<p>论文把犹他州 FORGE 三口地热井的 PDF 钻井报告转为可查询数据库：表格与编码按词位置读取，矢量图解析绘图，自由文本、变动版式和栅格图交给本地小模型，规则层再判可信度。作者主张小模型适合非结构化内容，固定版式和矢量图应由代码读取。</p>
-<p>rss · arXiv — cs.CL · 12月8日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 最有用的是分阶段验证思路：每个抽取步骤都对照流水线未生成的参考，而非只看最终问答；在六份工程师盲标的报告中，591 个字段有 92.9%正确，代码读取的套管和泥浆表全对，活动类别仅 62.5%；钻井参数图解析读对 98.5%的 1,075 个值，最佳视觉模型路线仅 47.2%，且 53 个失败值均由 LLM 写入。这套“固定版式交给代码、自由文本交给模型、规则层判可信度”的架构与分阶段审计方法，比单次准确率更可能长期复用。需注意本文仅见摘要，无法核对全文方法细节和完整局限。</p>
-<p><strong>「什么时候再读」</strong> 当你需要设计 PDF 表格、矢量图与自由文本混合抽取，或评估本地小模型是否该上场时，可回来对照分阶段验收指标；但本文仅见摘要，细节需查原文，且样例限于犹他州 FORGE 三口井，外推需谨慎。</p>
-<p><strong>标签</strong>: <code>#document extraction</code>, <code>#local LLMs</code>, <code>#evaluation methodology</code>, <code>#industrial drilling</code>, <code>#hybrid pipelines</code></p>
+<h3><a href="https://arxiv.org/abs/2612.13360">环境记录作为临床文书的造影剂</a> ⭐️ 8.1/10</h3>
+<p>研究在印度两家三级医院部署 AI 环境记录系统，十八周内 134 名医生记录 8,818 次诊疗。作者以“造影剂”作比：系统只捕捉对话，却暴露病历依赖静默查体、助手和患者自带记录等隐性来源，并重新分配文书劳动。</p>
+<p>rss · arXiv — cs.CL · 12月9日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 文章把环境记录比作医学影像中的造影剂，关键不在“自动写病历”，而在它只收对话后显影出的隐性来源：静默查体、助手、患者携带的记录。它还指出系统新增等待、核对与改写，多语言语码混合语句可能在转写中变义。这些对评估任何“减轻文书负担”的工具都长期有用。本次仅见摘要，无法核对完整证据与案例，结论应保留限度。</p>
+<p><strong>「什么时候再读」</strong> 当你评估医疗 AI 记录工具、设计多语言临床文书流程，或想判断“省时”是否只是把核对工作转给医生时，可重读；但本文仅见摘要，具体效果与失败案例仍需查全文。</p>
+<p><strong>标签</strong>: <code>#ambient scribing</code>, <code>#clinical documentation</code>, <code>#healthcare AI</code>, <code>#HCI</code>, <code>#multilingual contexts</code></p>
 <hr />
 <p><a id="item-reading-7"></a></p>
-<h3><a href="https://news.ncsu.edu/2026/12/rebel-canning-could-kill-you/">“叛逆装罐”（Rebel Canning）无视食品保存规则，可能致命</a> ⭐️ 8.0/10</h3>
-<p>北卡罗来纳州立大学的专家问答：Candice Christian 解释“叛逆装罐”为何拒绝既有食品安全规则，指出其依赖幸存者偏差，并强调低酸食品的家庭装罐必须遵循经测试配方，否则可能致命。</p>
-<p>rss · Tildes · 12月8日 16:12 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 这篇完整的专家问答把风险落到可核对细节：pH 4.6 是沸水罐装的酸度门槛；肉与海产需按测试配方用压力罐，蛋奶则没有安全测试配方，脂肪和浓稠质地会阻碍热穿透；腌渍醋须 5%酸度；南瓜只能块状装罐，不能做泥。肉毒杆菌无法靠看、闻、尝发现。这些“护栏”多年后仍是判断家庭装罐是否安全的具体清单。</p>
-<p><strong>「什么时候再读」</strong> 准备在家装罐低酸蔬菜、肉类，或看到网帖建议改配方、加黄油或减醋时，可回来核对护栏。注意文中“目前没有白桃测试配方”等说法有时间性，动手前应查最新机构指南。</p>
-<p><strong>标签</strong>: <code>#food safety</code>, <code>#home canning</code>, <code>#botulism</code>, <code>#food science</code>, <code>#risk</code></p>
+<h3><a href="https://blog.cloudflare.com/new-security-audit-skill/">开源新版安全审计技能：源于我们找到和漏掉的漏洞</a> ⭐️ 8.0/10</h3>
+<p>Cloudflare 开源新版 security-audit skill，称其实为审计 harness；作者主张 AI 代理加速写码与漏洞利用后，旧安全假设会更快失效，团队应固化不变量而非只堵单一路径，并把低危缺陷看作攻击链原语。</p>
+<p>rss · Cloudflare Blog · 12月9日 20:27 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 文章最有价值的不是开源公告，而是把“安全假设有保质期”落到工程做法：按代码单元派只读审查器，第二遍专找“应有却缺失的检查”，再跨单元追踪；每个发现回到源码确认输入控制与前置条件，不能确认就标“unclear”。作者自报盲测 10 个已修复内部漏洞找到 7 个、第 8 个关键部分，漏掉 2 个第三方库代码，这些设计与失败边界比跑分更值得留存。</p>
+<p><strong>「什么时候再读」</strong> 当你准备把 AI 代码审查接入合并流程，或想清理“暂时不修”的低危积压时，可回来对照其不变量与攻击链思路；注意这是 2026 年产品发布文，结果与成本均为作者自报，第三方库仍可能漏读。</p>
+<p><strong>标签</strong>: <code>#security</code>, <code>#vulnerability research</code>, <code>#AI agents</code>, <code>#code review</code>, <code>#software engineering</code></p>
 <hr />
 <p><a id="item-reading-8"></a></p>
-<h3><a href="https://claude.dev/blog/our-prs-doubled-every-45-days/">我们的 PR 每 45 天翻一番：代码评审如何跟上</a> ⭐️ 7.9/10</h3>
-<p>Anthropic 工程师复盘 PR 约每 45 天翻倍时，如何用结果数据、评估和细粒度审批策略，替代“所有改动都要人批”的流程；核心论点是只加 AI 评审不够，必须按风险决定谁来批。</p>
-<p>rss · claude.dev Blog · 12月8日 12:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 价值在失败路径：用评审评论做评估集因主观、非穷尽而失败，改用有单一事实来源的用户影响事故；多向量风险树召回尚可但精确率差，简化策略描述反而更有效。启动路径崩溃的例子表明审批难题常暴露架构风险。按意图变化再审批、每日结果监控的外层循环都可迁移。需注意这是带 beta 产品介绍的厂商文章，汇总指标也部分归功其他团队。</p>
-<p><strong>「什么时候再读」</strong> 当团队准备把合并权限交给自动化策略时，可回看评估集与每日监控；注意这是 2026 年 12 月的厂商复盘，部分清单在提取中缺失，产品仍处 beta。</p>
-<p><strong>标签</strong>: <code>#code review</code>, <code>#engineering management</code>, <code>#AI coding agents</code>, <code>#evaluation methodology</code>, <code>#developer productivity</code></p>
+<h3><a href="https://blog.coredump.cx/p/lets-make-a-theremin">来做一台特雷门琴</a> ⭐️ 8.0/10</h3>
+<p>一篇动手搭建简易电容式特雷门琴的指南：用施密特触发反相器构成两个振荡器，经 XOR 混频和 RC 低通把微小频率差转成音频；作者强调重点不在音色，而在隔空电容传感与电路原理。</p>
+<p>rss · Tildes · 12月9日 01:03 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 文章把抽象原理放进可复现的搭建过程：从施密特触发振荡器如何充放电，到 XOR 如何把两路频率差变成占空比变化的脉冲、再经 RC 滤波得到音频。它不回避缺陷，明确指出该振荡器阈值不受控、频率只能试出来，并解释面包板长跳线会当天线、令两个振荡器锁频，因此要分芯片并注意天线面积与摆放。这些约束和调试思路比成品音色更有长期参考价值。</p>
+<p><strong>「什么时候再读」</strong> 当你准备用面包板试做电容式传感、或发现两路振荡器总是锁在同一频率时，可以回来核对布线、芯片分隔和天线面积；若想要完整特雷门琴的音量与音色，本文只提供简化原型。</p>
+<p><strong>标签</strong>: <code>#electronics</code>, <code>#DIY</code>, <code>#theremin</code>, <code>#capacitive-sensing</code>, <code>#oscillators</code></p>
 <hr />
 <p><a id="item-reading-9"></a></p>
-<h3><a href="https://claude.dev/blog/unhobbling-agent-harnesses/">松绑智能体运行框架</a> ⭐️ 7.2/10</h3>
-<p>这篇 Claude 工程博客中，Lance Martin 主张：许多为弥补旧模型弱点而加的提示、固定流程、窄工具和预算，在更强模型上常只增成本；应通过评测判断何时松绑。文中以支持台基准举例并介绍审计命令。</p>
-<p>rss · claude.dev Blog · 12月8日 12:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 价值在于把“脚手架”从能力补丁变成可审计的设计变量：如重复核验让成本升约 23%却无性能收益，6,000 token 预算下末五张工单解决率仅 41%、40,000 时为 100%。这些例子给出去规则、放宽工具与预算、让模型自行委派的因果线索。需记住数据来自厂商自设场景且审计模式为自行植入，结论随模型版本变化，仍应用自己的评测验证。</p>
-<p><strong>「什么时候再读」</strong> 当你维护提示、工具或预算，发现智能体成本上升而准确率未升，或准备升级模型时，可重读并按本文清单做前后评测；其中的命令和结论带有明显版本与厂商场景限制。</p>
-<p><strong>标签</strong>: <code>#agent-harness</code>, <code>#llm-agents</code>, <code>#prompt-engineering</code>, <code>#harness-design</code>, <code>#ai-engineering</code></p>
+<h3><a href="https://fossfeed.com/noted/immich-500k-photos">我用 50 万张照片测试 Immich：到底有多好用？</a> ⭐️ 8.0/10</h3>
+<p>作者分两部分实测 Immich：先在 3.4.2 上导入 5 万张合成 JPEG，再在 Proxmox 容器扩到 50 万张，记录索引、后台任务、资源占用、存储增长与浏览响应。核心结论是照片计数会先于缩略图等后台处理完成，大规模下“最近添加”浏览明显卡顿。</p>
+<p>rss · Noted · 12月9日 23:34 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 它的价值在于把“已索引”和“可浏览”拆开：首轮计数到 5 万只用了约 7 秒，后台队列却还要近 18 分钟；50 万张后续测试中，每 10 万张到队列空闲约 28–60 分钟，磁盘占用也不只来自原图。作者还给出 CPU、内存、交换、请求延迟和“最近添加”加载约 19 秒的实测，并明确这是合成小图、关闭机器学习、单一环境和两次浏览测试。这种“先查队列、再判断体验”的方法，比单个速度数字更可复用。</p>
+<p><strong>「什么时候再读」</strong> 当你准备把大批照片迁入 Immich，或看到照片计数已完成但缩略图仍未就绪时，可回来读。它基于合成 JPEG、关闭机器学习、单一测试环境与硬件，耗时不适用于手机 HEIC 或真实相册，适合借它的队列观察法做容量判断。</p>
+<p><strong>标签</strong>: <code>#self-hosting</code>, <code>#photo-management</code>, <code>#benchmarking</code>, <code>#Immich</code>, <code>#performance</code></p>
+<hr />
+<p><a id="item-reading-10"></a></p>
+<h3><a href="https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb">RTFB：加州法案 AB 1 与 SB 27</a> ⭐️ 7.8/10</h3>
+<p>兹维·莫肖维茨逐条解读加州 AB 1 与 SB 27：前者在 SB 53 基础上加入嵌入式评估员、关停权限与更严执法，他强烈支持；后者用算力比例上限、研发冷却期等工具放慢前沿，他因紧迫性支持，同时指出定义与执行难题。</p>
+<p>rss · Don't Worry About the Vase · 12月8日 23:12 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 价值在于把法案拆成可检验的机制：嵌入式评估员如何入驻、90 天报告与作伪证责任，10^25 FLOPs 门槛，RSI 与灾难性风险定义，以及 SB 27 的算力比例上限和冷却期。作者还给出具体反例：“一人受伤”定义会漏掉无人受伤事件，日志留存可能误伤零数据保留 API。这些设计张力可作 AI 监管案例长期参考，但条文会变，需注意时效。</p>
+<p><strong>「什么时候再读」</strong> 当你需要比较算力门槛、嵌入式评估或研发冷却期等监管工具，或评估法案条文被后续修订后哪些设计仍成立时，可回来重读；具体条款与编号会过时。</p>
+<p><strong>标签</strong>: <code>#AI policy</code>, <code>#AI safety regulation</code>, <code>#California legislation</code>, <code>#compute governance</code>, <code>#bill analysis</code></p>
 <hr /></article></main><footer>这是候选阅读清单，模型推荐仅供参考。收录由我自己决定。<br>由 <a href="https://github.com/Thysrael/Horizon">Horizon</a> 整理 · <a href="https://github.com/fullstackjam/horizon">源码与订阅配置</a></footer></div></body></html>
