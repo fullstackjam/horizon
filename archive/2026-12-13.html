@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>给自己留一点阅读时间 · Jam's Reading List</title><meta name="description" content="一些值得认真读，也值得以后重读的文章。">
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='56'%3E📖%3C/text%3E%3C/svg%3E"></head>
+<body><div class="wrap"><header class="brand"><a class="wordmark" href="/">Jam's Reading List</a><a class="small" href="/archive/">往期清单 ↗</a></header>
+<main><p class="eyebrow">本期候选 · 2026-12-13</p><h1>给自己留一点阅读时间</h1>
+<p class="intro">一些值得认真读，也值得以后重读的文章。先看看推荐理由，再决定打开原文、读一读，或者收进自己的阅读清单。</p>
+<article><blockquote>
+<p>从 17 篇候选中选出 3 篇值得读的文章。</p>
+</blockquote>
+<hr />
+<p><strong>本期值得读</strong></p>
+<ol>
+<li><a href="#item-reading-1">MediaTek mt_wifi 接入点驱动：认证绕过与密钥恢复披露</a> ⭐️ 8.3/10</li>
+<li><a href="#item-reading-2">沉船打捞的残酷生意</a> ⭐️ 8.0/10</li>
+<li><a href="#item-reading-3">《“他做了什么要受此对待？”：1917 年美国反公制漫画》</a> ⭐️ 7.0/10</li>
+</ol>
+<hr />
+<h2>本期值得读</h2>
+<p><a id="item-reading-1"></a></p>
+<h3><a href="https://www.openwall.com/lists/oss-security/2026/12/12/5">MediaTek mt_wifi 接入点驱动：认证绕过与密钥恢复披露</a> ⭐️ 8.3/10</h3>
+<p>作者以自购 GL.iNet GL-MT6000 的固件为测试对象，称未与厂商事先协调即披露 MediaTek 专有 mt_wifi 接入点驱动中的 WPA2/WPA3 认证绕过、SAE 密钥恢复、未认证帧注入、PMF 绕过及预认证拒绝服务，并建议受影响路由器改用 OpenWrt 与开源 mt76 驱动。</p>
+<p>rss · Tildes · 12月12日 20:49 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 文章把多个失败模式串成可操作的审计线索：WPS 厂商元素可让关联绕过 RSN 校验，GenRandom 以 jiffies 为种子、RandomByte 的 32 位 LFSR 使 SAE 随机数可被穷搜，PMF 对 action frame 的 category 高位处理不一致又造成绕过。邮件本身是摘要，完整复现与源码链接在外部文章；其中关于握手状态、PRNG 误用和解析差异的教训，多年后仍可作为嵌入式 Wi-Fi 驱动的检查表。</p>
+<p><strong>「什么时候再读」</strong> 当你审计嵌入式 Wi-Fi 驱动、核对某款路由器固件是否包含 MediaTek 修复，或需要解释 WPA3/PMF 状态校验为何失效时可回来读。注意这是 2026 年针对 mt_wifi 7.6.x 固件的披露，后续版本状态需另行核实。</p>
+<p><strong>标签</strong>: <code>#Wi-Fi security</code>, <code>#vulnerability research</code>, <code>#embedded firmware</code>, <code>#cryptographic failures</code>, <code>#MediaTek</code></p>
+<hr />
+<p><a id="item-reading-2"></a></p>
+<h3><a href="https://daily.jstor.org/the-cutthroat-business-of-shipwrecks/">沉船打捞的残酷生意</a> ⭐️ 8.0/10</h3>
+<p>文章以 1627 年葡萄牙沉船等案例，梳理欧洲“海难物权”从领主特权、王室法令到打捞分成的演变，并讨论大西洋奴隶贸易如何利用非洲潜水员的水下技能。它说明：沉船打捞并非简单“先到先得”，而是习俗、法律与权力的残酷争夺。</p>
+<p>rss · Tildes · 12月12日 23:25 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 文章最有价值之处，是把抽象产权争端落到具体场景：亨利三世“人、狗、猫”逃生则保留三个月的规定，可能如何制造谋害幸存者的动机；1641 年“金葡萄号”沉船后村民成帮抢夺，也呈现秩序崩坏时的打捞现实。作者同时辨明恐怖传说多缺证据，并借塞内冈比亚和黄金海岸潜水员的遭遇说明，稀缺技能能让被奴役者争取到有限分成，却不改变剥削关系。这些法律分类与权力分析多年后仍有助于理解资源争夺。</p>
+<p><strong>「什么时候再读」</strong> 当你需要思考海难物权、打捞报酬或奴隶制如何嵌入海洋经济时，可回来重读。文章聚焦欧洲与大西洋，案例多为早期近代，不宜当作当代海事法指南。</p>
+<p><strong>标签</strong>: <code>#maritime history</code>, <code>#legal history</code>, <code>#shipwrecks</code>, <code>#salvage</code>, <code>#Atlantic history</code></p>
+<hr />
+<p><a id="item-reading-3"></a></p>
+<h3><a href="https://publicdomainreview.org/collection/anti-metric-cartoon/">《“他做了什么要受此对待？”：1917 年美国反公制漫画》</a> ⭐️ 7.0/10</h3>
+<p>本文由 1917 年《美国机械师》一幅反公制漫画切入，追溯美国对公制的长期抵触：杰斐逊标准被海盗截获、美制单位自 1893 年起由公制定义，以及 1999 年火星探测器因单位混用失败。作者强调，度量衡也是文化身份而非纯技术选择。</p>
+<p>rss · Tildes · 12月12日 16:31 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 文章不长，主要是为一张漫画补背景，却把几个节点连成有力叙事：杰斐逊的公制标准因私掠船未能抵达；美制单位自 1893 年起在法律上由公制定义；Brophy 1917 年称改用公制会触及“所有商业的命脉”；1999 年火星轨道器则显示单位混用的高昂代价。多年后仍值得记住的是那个讽刺：美国长期抵制一个自己已依赖的制度，这也能迁移到其他标准之争。局限是 Brophy 的论证只被引用而未细究，战时美军使用公制、漫画说服效果等说法缺少展开。</p>
+<p><strong>「什么时候再读」</strong> 当你面对度量衡、软件标准或组织流程的统一争执，想判断反对者是文化保守还是成本顾虑时，可重读这篇。它只适合作为 1917 年争论的入门背景，不适合寻找公制史的完整论证。</p>
+<p><strong>标签</strong>: <code>#metric system</code>, <code>#standards and measurement</code>, <code>#American history</code>, <code>#history of technology</code>, <code>#cultural resistance to change</code></p>
+<hr /></article></main><footer>这是候选阅读清单，模型推荐仅供参考。收录由我自己决定。<br>由 <a href="https://github.com/Thysrael/Horizon">Horizon</a> 整理 · <a href="https://github.com/fullstackjam/horizon">源码与订阅配置</a></footer></div></body></html>
