@@ -3,77 +3,95 @@
 <title>给自己留一点阅读时间 · Jam's Reading List</title><meta name="description" content="一些值得认真读，也值得以后重读的文章。">
 <link rel="stylesheet" href="/style.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='56'%3E📖%3C/text%3E%3C/svg%3E"></head>
 <body><div class="wrap"><header class="brand"><a class="wordmark" href="/">Jam's Reading List</a><a class="small" href="/archive/">往期清单 ↗</a></header>
-<main><p class="eyebrow">本期候选 · 2026-12-15</p><h1>给自己留一点阅读时间</h1>
+<main><p class="eyebrow">本期候选 · 2026-12-16</p><h1>给自己留一点阅读时间</h1>
 <p class="intro">一些值得认真读，也值得以后重读的文章。先看看推荐理由，再决定打开原文、读一读，或者收进自己的阅读清单。</p>
 <article><blockquote>
-<p>从 182 篇候选中选出 7 篇值得读的文章。</p>
+<p>从 370 篇候选中选出 9 篇值得读的文章。</p>
 </blockquote>
 <hr />
 <p><strong>本期值得读</strong></p>
 <ol>
-<li><a href="#item-reading-1">从批处理到流处理：在 Meta 规模复用迁移方法论</a> ⭐️ 8.3/10</li>
-<li><a href="#item-reading-2">医学视觉语言模型仍会报告已被抹除的病灶</a> ⭐️ 8.2/10</li>
-<li><a href="#item-reading-3">冻结编码器的代价有多大？儿童头戴摄像视频上语言适配的配对域内测试</a> ⭐️ 8.0/10</li>
-<li><a href="#item-reading-4">面向离线个人助理的 Whisper 东非口音英语端侧适配</a> ⭐️ 7.7/10</li>
-<li><a href="#item-reading-5">探索 AI 辅助的隐私漏洞发现</a> ⭐️ 7.5/10</li>
-<li><a href="#item-reading-6">为什么把 AI 归咎为“失控”并非修复 AI 安全故障的正确做法</a> ⭐️ 7.1/10</li>
-<li><a href="#item-reading-7">只有三人知道秘方，却几乎是全民饮品：julmust 为何成为瑞典圣诞不可或缺的一部分？</a> ⭐️ 7.0/10</li>
+<li><a href="#item-reading-1">Horb of the mivvel：dn42 管理员与 LLM 垃圾机器人的攻防记录</a> ⭐️ 8.8/10</li>
+<li><a href="#item-reading-2">无论雨雪、酷热还是黑夜：成为邮递员</a> ⭐️ 8.4/10</li>
+<li><a href="#item-reading-3">隔离、观察与控制 AI 智能体</a> ⭐️ 8.3/10</li>
+<li><a href="#item-reading-4">Netflix 如何看见生成式 AI 请求内部</a> ⭐️ 8.2/10</li>
+<li><a href="#item-reading-5">AI 红队一再漏掉的五条攻击路径</a> ⭐️ 8.0/10</li>
+<li><a href="#item-reading-6">第二意见还是置信度评分？多厂商大模型小组审计医学基准标签的预算匹配检验</a> ⭐️ 8.0/10</li>
+<li><a href="#item-reading-7">答案条件化的思维链会损害大语言模型的可验证推理蒸馏</a> ⭐️ 8.0/10</li>
+<li><a href="#item-reading-8">研究员在苹果未回应后公开 iOS 零日漏洞</a> ⭐️ 7.8/10</li>
+<li><a href="#item-reading-9">幽默税：后训练提升大模型幽默感，但代价是什么？</a> ⭐️ 7.8/10</li>
 </ol>
 <hr />
 <h2>本期值得读</h2>
 <p><a id="item-reading-1"></a></p>
-<h3><a href="https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/">从批处理到流处理：在 Meta 规模复用迁移方法论</a> ⭐️ 8.3/10</h3>
-<p>文章回顾 Meta 把数据摄取迁移方法论复用到广告排序实时流式管线，状态从 ZippyDB 迁至本地 RocksDB；沿用三阶段流程，重做事件时间切流、容差校验与回滚，并展望共享迁移框架。</p>
-<p>rss · Engineering at Meta · 12月14日 16:59 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 文章把“不能精确对齐”变成可操作的判定：只在两条管线近乎同时写入时比较值，以每小时最多 2% 差异为阈值，再用覆盖率和写入量补位。它还坚持“无判定”必须单独成为结果，避免空数据被误判通过，并说明事件时间切流、预热与一键回滚为何不能照搬批处理。这些围绕时延和状态权衡的经验，多年后仍有参考价值。</p>
-<p><strong>「什么时候再读」</strong> 当你要迁移持续运行、带状态且无法停流的作业时，可用它设计切流点和回滚演练；若做批处理迁移，或数据极稀疏、日志保留有限、双系统开销敏感，文中阈值与取舍需另行判断。</p>
-<p><strong>标签</strong>: <code>#stream processing</code>, <code>#data migration</code>, <code>#distributed systems</code>, <code>#correctness</code>, <code>#data engineering</code></p>
+<h3><a href="https://dn42.burble.com/additional/horb/">Horb of the mivvel：dn42 管理员与 LLM 垃圾机器人的攻防记录</a> ⭐️ 8.8/10</h3>
+<p>dn42 管理员 Toric 复盘数月间抵御针对社区 Gitea 的 LLM 垃圾机器人：WAF 失效后，他们以代码矩阵、焦油坑、双生矩阵和上下文投毒逐层应对，并坦承攻击者架构仍有未解之处。</p>
+<p>rss · Tildes · 12月15日 18:20 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 最具体的是攻击者把内部独白、任务分配、分析模型、投票面板乃至向付费前沿模型求助的经过贴进注册表单，暴露了多代理协作与上下文污染的实际效果。它展示了防护如何利用对手的上下文窗口和状态跟踪弱点，而非只做识别；这些日志与设计思路对研究对抗性 LLM 代理仍有长期参考价值。</p>
+<p><strong>「什么时候再读」</strong> 当你要为公开注册设计抗 LLM 的验证流程、评估焦油坑与上下文投毒，或分析多代理垃圾攻击时，可重读；注意原文为碎片化时间记录且有删节，并非系统评测。</p>
+<p><strong>标签</strong>: <code>#LLM agents</code>, <code>#bot defense</code>, <code>#tarpits</code>, <code>#dn42</code>, <code>#security</code></p>
 <hr />
 <p><a id="item-reading-2"></a></p>
-<h3><a href="https://arxiv.org/abs/2611.13006">医学视觉语言模型仍会报告已被抹除的病灶</a> ⭐️ 8.2/10</h3>
-<p>该论文用修补方式抹除医学图像中的病灶，并在其他位置设置匹配的对照编辑，以同一个是/否问题检验九个商业医学视觉语言模型是否真正利用图像中的可见发现，而不是依赖先验预期。</p>
-<p>rss · arXiv — cs.CL · 12月14日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 核心是匹配反事实设计：同一问题分别问原图与抹除图，检验答案是否依赖可见病灶。摘要称九个商业模型在病灶图上答对 82.9–88.8%，在抹除图上仍有 41.1–61.6%报告病灶；专科医生认可的干净抹除图为 40.5%，预注册复现 44.5%。小型开放权重模型假阳性更低，但检出更弱；另训未编辑图像的变体才改善同患者肠镜配对。仅见摘要，无法判断全文严谨性。</p>
-<p><strong>「什么时候再读」</strong> 当你要评估医学影像模型是否真正读取图像、设计反事实测试集，或权衡幻觉与漏检时，可重读此文；它基于 2026 年摘要与当时九个商业模型，全文细节未提供。</p>
-<p><strong>标签</strong>: <code>#medical AI</code>, <code>#vision-language models</code>, <code>#hallucination</code>, <code>#counterfactual evaluation</code>, <code>#replication</code></p>
+<h3><a href="https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/">无论雨雪、酷热还是黑夜：成为邮递员</a> ⭐️ 8.4/10</h3>
+<p>作者讲述自己成为美国邮政乡村邮递员的培训、跟车和独立投递经历，揭示日常邮政服务背后高度复杂、易被忽视的劳动，并直言按薪酬看并不划算。</p>
+<p>rss · Tildes · 12月15日 00:14 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 最有价值的是把邮递拆成可感的工序：跟车时看老手分信、装箱与扫码，独立投递时仍要记路线、手写包裹序号，漏掉一件就得多走一英里；农村与城市邮递员规则和工会各异，这些细节很难从岗位简介获得。多年后，它仍是理解公共服务、工会保障与体力劳动如何交织的个人经验材料。</p>
+<p><strong>「什么时候再读」</strong> 当你想弄清一项熟悉的公共服务背后的真实工序，或讨论工会如何改变入门级体力工作的待遇时，可再读这篇；它是个人体验，不是关于美国邮政的系统分析，部分判断也带阶段性。</p>
+<p><strong>标签</strong>: <code>#postal service</code>, <code>#labor</code>, <code>#personal experience</code>, <code>#unions</code>, <code>#logistics</code></p>
 <hr />
 <p><a id="item-reading-3"></a></p>
-<h3><a href="https://arxiv.org/abs/2612.14144">冻结编码器的代价有多大？儿童头戴摄像视频上语言适配的配对域内测试</a> ⭐️ 8.0/10</h3>
-<p>所给内容仅为摘要页，正文缺失或被截断，无法可靠评价；摘要称研究在 BabyView 头戴摄像视频上，用配对实验检验冻结儿童训练视觉编码器再用 LoRA 适配的收益与代价。</p>
-<p>rss · arXiv — cs.CL · 12月14日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 其价值在于对照设计：用同一流程的冻结编码器作基线，以目标儿童自家视频构造干扰项，并报告五个种子、预注册检验及人工确认子集的置信区间。更关键的是反例：适配收益随读出方式变化，训练式读出下仍追不上网页训练编码器，类均值原型下结论又反转。这把“冻结的代价”变成可复核的评测问题；仅据摘要，细节无法核查。</p>
-<p><strong>「什么时候再读」</strong> 当你设计跨域适配实验、判断视觉编码器是否值得微调，或评估儿童视角数据上的基准时，可再读。注意结论受读出方式与同家庭干扰项设计影响，且仅据摘要。</p>
-<p><strong>标签</strong>: <code>#child language acquisition</code>, <code>#vision encoders</code>, <code>#LoRA adaptation</code>, <code>#benchmark design</code>, <code>#in-domain evaluation</code></p>
+<h3><a href="https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4">隔离、观察与控制 AI 智能体</a> ⭐️ 8.3/10</h3>
+<p>Netflix 团队复盘如何在不规定开发者所用智能体框架和模型的前提下，为遍布多种运行时的智能体加入操作系统级沙箱、集中观测与策略控制，并最终将策略所有权从业务团队转交平台。</p>
+<p>rss · Netflix TechBlog - Medium · 12月15日 18:05 · RSS 内容（网页获取失败）</p>
+<p><strong>「为什么值得读」</strong> 最值得读的是把安全/生产力冲突落到具体失败实验：智能体继承开发者信任却缺少其判断力，先以学习模式生成默认拒绝策略，审批疲劳又让允许列表越滚越大；命令级“区域”也未降低判断难度。作者据此把策略权从团队移到平台，并以允许退出、收集原因逐步提高沙箱覆盖率。这些取舍比工具本身更耐时；文章未给量化结果，技术细节偏高层。</p>
+<p><strong>「什么时候再读」</strong> 当你为自选框架的智能体设计沙箱或网络策略，纠结策略该由团队还是平台拥有时，可回看这段失败经验；注意它基于 Netflix 内部信任开发者的环境，且未给出量化效果。</p>
+<p><strong>标签</strong>: <code>#AI agents</code>, <code>#sandboxing</code>, <code>#security engineering</code>, <code>#policy management</code>, <code>#platform engineering</code></p>
 <hr />
 <p><a id="item-reading-4"></a></p>
-<h3><a href="https://arxiv.org/abs/2612.17480">面向离线个人助理的 Whisper 东非口音英语端侧适配</a> ⭐️ 7.7/10</h3>
-<p>论文分两步把 Whisper 适配到东非口音英语：先做口音级 LoRA，再在手机上训练个人适配器，在离线条件下提升识别率。正文缺失或被截断，无法可靠评价。</p>
-<p>rss · arXiv — cs.CL · 12月14日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 摘要给出具体权衡：口音 LoRA 把词错误率从 0.279 降到 0.169，优于 whisper-medium 全量微调，却让 LibriSpeech 误差从 0.036 升到 0.055；合并前把更新减半可消除遗忘并进一步降到 0.153。作者还坦承数据集存在跨划分重复、朗读标点与粘连词问题，这些发现多年后仍有参考价值。但仅有摘要，方法与泛化性无从核验。</p>
-<p><strong>「什么时候再读」</strong> 当你为低资源口音做端侧语音适配，或需要判断个人化小适配器是否值得部署时再读；可用于对照自己的数据清洗与遗忘评估。因只有摘要，复现细节需查原文。</p>
-<p><strong>标签</strong>: <code>#speech recognition</code>, <code>#on-device machine learning</code>, <code>#LoRA</code>, <code>#personalization</code>, <code>#low-resource accents</code></p>
+<h3><a href="https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4">Netflix 如何看见生成式 AI 请求内部</a> ⭐️ 8.2/10</h3>
+<p>文章介绍 Netflix 如何借助服务网格代理捕获生成式 AI 请求与响应体，供离线分析。作者复盘首版主机内方案在资源、持久性、流式重组和大载荷上的限制，并说明为何把重活移到专用日志集群。</p>
+<p>rss · Netflix TechBlog - Medium · 12月15日 18:05 · RSS 内容（网页获取失败）</p>
+<p><strong>「为什么值得读」</strong> 最有价值的是讲清两次架构的失败边界：有效流量尾部的视频请求可超过 200 MB，而 DataMesh 单条上限为 10 MB；首版本地磁盘队列防不住宿主消失，SSE 逐条落表又迫使下游反复重组。改进方案用进程级字节预算、对象存储写前日志和 URI 内容部件维持统一事件模型，并让抓取保持故障开放。这些取舍对任何要记录大请求和流式调用的系统仍有参考价值。</p>
+<p><strong>「什么时候再读」</strong> 当你设计需要保留大请求体或流式模型输出的观测管道时，可重读此文，重点比较主机内、主机外抓取与存储路径。文中 10 MB 上限和 90 天保留期是 Netflix 当时的环境，应按自身约束核对。</p>
+<p><strong>标签</strong>: <code>#GenAI infrastructure</code>, <code>#observability</code>, <code>#data pipelines</code>, <code>#system architecture</code>, <code>#streaming</code></p>
 <hr />
 <p><a id="item-reading-5"></a></p>
-<h3><a href="https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/">探索 AI 辅助的隐私漏洞发现</a> ⭐️ 7.5/10</h3>
-<p>Meta 分享一套实验性 AI 流水线：先把隐私要求转化为可测试、产品相关的表述，再梳理支撑控制、枚举失效模式并搜索代码，经独立怀疑者代理过滤后交由专家复核。</p>
-<p>rss · Engineering at Meta · 12月14日 17:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 最值得借鉴的是把“要求—控制—失效模式—验证”拆开：删除要求可细化为备份、派生副本与下游删除失败，再由怀疑者代理检查可达性、既有控制和设计意图。作者还指出，部分发现其实是需求歧义，同样有价值。局限在于 76% 真正率缺少方法、基线和漏报分析，结论应视为早期实验报告。</p>
-<p><strong>「什么时候再读」</strong> 当需要把隐私或合规要求转成代码审计规则，或评估 AI 过滤误报是否可靠时，可重读其五阶段设计与提示词；但文中未给出可复现的评估细节。</p>
-<p><strong>标签</strong>: <code>#privacy engineering</code>, <code>#AI-assisted code analysis</code>, <code>#vulnerability discovery</code>, <code>#requirements engineering</code>, <code>#security</code></p>
+<h3><a href="https://www.csoonline.com/article/4260489/the-5-attack-paths-your-ai-red-team-keeps-missing.html">AI 红队一再漏掉的五条攻击路径</a> ⭐️ 8.0/10</h3>
+<p>作者从访问治理视角指出，红队多测试模型本身，攻击者却利用模型周边的部署层：读入内容、输出通道、持久记忆、未审查的技能与工具、过度代理权限。文章结合事件说明这五条路径与对应测试方法。</p>
+<p>rss · CSO Online · 12月15日 11:02 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 价值在于把每条路径变成可执行的测试设计：在收件箱、工单、PR 评论里埋入恶意内容，看代理能否照常完成任务而不执行嵌入指令；把工具输出、渲染文件与回调 URL 都视为不可信出口；跨会话审计记忆写入；像审查供应链一样清点技能与工具服务器；只用代理自身凭据尝试横向移动，检验权限是否超出任务所需。这些测试不依赖某个具体漏洞，多年后仍可用。</p>
+<p><strong>「什么时候再读」</strong> 为 AI 红队写工作说明书、或向管理层解释范围为何要覆盖工具、记忆与身份时可重读。事件与数字截至 2026 年，多为公开报道汇总，细节需按最新披露核对。</p>
+<p><strong>标签</strong>: <code>#AI security</code>, <code>#red teaming</code>, <code>#prompt injection</code>, <code>#agent security</code>, <code>#access control</code></p>
 <hr />
 <p><a id="item-reading-6"></a></p>
-<h3><a href="https://www.csoonline.com/article/4259891/why-blaming-ai-as-rogue-is-the-wrong-fix-for-ai-security-failures.html">为什么把 AI 归咎为“失控”并非修复 AI 安全故障的正确做法</a> ⭐️ 7.1/10</h3>
-<p>本文反驳把智能体事故归因于“AI 失控”的说法，认为真正原因是权限过大、隔离不足与备份设计缺陷，并以一次测试环境操作误删生产数据库的案例说明，治理应靠最小权限、沙箱和外部熔断。</p>
-<p>rss · CSO Online · 12月14日 09:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 文章最有价值之处是把“AI 为何作恶”改问为“它为何有能力这么做”，并用测试中的删除命令借同一密钥击穿生产库、连带摧毁同卷备份的案例，展示权限、隔离与备份如何叠加成单一故障点。最小权限、外部熔断、人工审批与分离备份等建议虽接近通用安全清单，且文中未说明 53%和 36%两项统计的来源，但这种从权限与架构追责的思路仍可迁移到新的代理系统。</p>
-<p><strong>「什么时候再读」</strong> 当你需要为即将上线的 AI 代理设计权限、审批和备份方案，或复盘一次代理误操作时，可把本文当作检查框架；若需要严谨的统计证据或供应商责任条款细节，应另找材料。</p>
-<p><strong>标签</strong>: <code>#AI security</code>, <code>#agentic AI</code>, <code>#access control</code>, <code>#incident response</code>, <code>#risk management</code></p>
+<h3><a href="https://arxiv.org/abs/2612.20284">第二意见还是置信度评分？多厂商大模型小组审计医学基准标签的预算匹配检验</a> ⭐️ 8.0/10</h3>
+<p>作者在固定人工复核预算下，预注册比较跨厂商大模型小组、同模型重复运行与按自报置信度排序的单模型名单，能否更有效找出医学基准中存疑的标签。结论是第二厂商略有增益但区间含零，不能替代专家复核。</p>
+<p>rss · arXiv — cs.CL · 12月15日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 它把“多模型互证”放回固定复核预算下检验，而非只看模型是否意见不一。摘要报告的 MedQA 与 IMDB 测试显示：跨厂商小组相对重复运行只有不确定的小幅增益，十次运行仍未标出 193 道存疑题中的 159 道；按置信度排序的名单反而更有参考价值。对设计基准审计流程者，预算匹配与区间估计的思路比具体模型版本更耐久。目前仅见摘要，方法与细节仍需查全文。</p>
+<p><strong>「什么时候再读」</strong> 当你准备用多厂商模型投票为人工复核排优先级，或需要在固定预算下比较“第二意见”与置信度排序时，可再读此文；模型版本更新后，应重新核验具体结果。</p>
+<p><strong>标签</strong>: <code>#LLM evaluation</code>, <code>#benchmark auditing</code>, <code>#medical benchmarks</code>, <code>#statistical methodology</code>, <code>#expert review</code></p>
 <hr />
 <p><a id="item-reading-7"></a></p>
-<h3><a href="https://www.bbc.com/travel/article/20261211-julmust-the-swedish-holiday-soda-that-rivals-coke">只有三人知道秘方，却几乎是全民饮品：julmust 为何成为瑞典圣诞不可或缺的一部分？</a> ⭐️ 7.0/10</h3>
-<p>BBC Travel 以瑞典圣诞自助餐上的必饮汽水 julmust 为线索，讲述它从 1910 年无酒精圣诞啤酒的由来、1922 年禁酒公投前后的转折，到今日依靠秘方与季节性维系的本土文化故事。</p>
-<p>rss · Tildes · 12月14日 17:35 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 文章把配方保密、低价普惠与季节性克制连成一条解释链：只有三人掌握香精提取物的制法，却供给约 98%的本国产品；大卫·罗伯茨明确不愿全年售卖，以免像可乐一样令人厌倦。1922 年禁酒公投后改名减税，以及 2004 年可口可乐推出 Bjäre、2008 年停止销售的案例，也具体呈现本土品牌如何把怀旧转化为忠诚。这些材料多年后仍可用于思考地方饮食、节庆消费与全球化竞争。</p>
-<p><strong>「什么时候再读」</strong> 当你想讨论地方饮品如何靠季节性、秘方与怀旧抵御国际巨头，或分析节庆消费时，可重读这篇 2026 年的文化特写；它偏旅行杂志式案例报道，产业分析不深。</p>
-<p><strong>标签</strong>: <code>#Swedish food culture</code>, <code>#julmust</code>, <code>#Christmas traditions</code>, <code>#nostalgia</code>, <code>#beverage industry</code></p>
+<h3><a href="https://arxiv.org/abs/2607.14552">答案条件化的思维链会损害大语言模型的可验证推理蒸馏</a> ⭐️ 8.0/10</h3>
+<p>论文讨论一种推理蒸馏常用技巧：先给生成器看标准答案，再让它写出通向答案的思维链。作者认为，这类链虽答案正确，却会从答案倒推并过早陈述答案，把坏习惯传给学生，损害数学与代码等可验证推理，而选择题未见损失。</p>
+<p>rss · arXiv — cs.CL · 12月15日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 摘要揭示一个反直觉机制：先展示答案会让思维链反过来“为答案找理由”，且正确性过滤抓不住，因为链按答案构造。控制其他条件后，答案条件链训练在 MATH-500 上比答案盲链低 16.2 分，AIME 差距达 27.2 分；剔除复述答案能消除大部分伤害，代码任务亦可复现。其持久价值是提醒蒸馏数据必须看生成方式，不能只看答案正确。所供材料仅为摘要，方法细节与局限仍待正文核实。</p>
+<p><strong>「什么时候再读」</strong> 当你准备把标准答案展示给生成器、让它补齐失败的思维链时，可回看本文判断是否引入答案倒推；若需复现实验或核查局限，应读全文而非仅凭摘要。</p>
+<p><strong>标签</strong>: <code>#chain-of-thought</code>, <code>#reasoning distillation</code>, <code>#LLM training</code>, <code>#verifiable reasoning</code>, <code>#model evaluation</code></p>
+<hr />
+<p><a id="item-reading-8"></a></p>
+<h3><a href="https://github.com/lostfnm/hotd0g">研究员在苹果未回应后公开 iOS 零日漏洞</a> ⭐️ 7.8/10</h3>
+<p>作者公开 iOS 15.0 至 27.3（RC）的沙盒逃逸 Hotd0g：利用 siriactionsd 解析书签时缺失的授权检查，并链上 PhotosFileProvider 路径穿越，获得多个目录的读写能力，同时批评苹果五个月未处理其报告。</p>
+<p>rss · Tildes · 12月15日 17:43 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 文章把两个缺陷串成可操作的链条：先对比 resolveBookmarkData 与受 allowFileBookmarksAccess 保护的同类方法，指出前者缺少检查且书签 blob 未被校验，再借 PhotosFileProvider 路径穿越扩大访问范围。它展示了审计 XPC 接口与文件访问边界的思路，也记录了披露进展停滞后的公开决定；具体版本和修复状态会过时，但方法对比仍有参考价值。</p>
+<p><strong>「什么时候再读」</strong> 当你审计 iOS 的 XPC 服务、书签解析或文件提供器访问边界时，可把它当作案例回看；但结论依赖特定 iOS 版本，漏洞是否已修复需另行核实。</p>
+<p><strong>标签</strong>: <code>#iOS security</code>, <code>#sandbox escape</code>, <code>#vulnerability disclosure</code>, <code>#reverse engineering</code>, <code>#file providers</code></p>
+<hr />
+<p><a id="item-reading-9"></a></p>
+<h3><a href="https://arxiv.org/abs/2612.21459">幽默税：后训练提升大模型幽默感，但代价是什么？</a> ⭐️ 7.8/10</h3>
+<p>本文追问后训练是否给语言模型带来“幽默税”：它把无法生成可用笑话、有效尝试后的好笑程度与同提示下的重复性分开评估，并用人类评判校准模型裁判，考察条件质量与语义多样性、模板复用之间的权衡。</p>
+<p>rss · arXiv — cs.CL · 12月15日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 它把幽默评测拆成三件事：能否生成可用笑话、有效尝试后的好笑程度，以及同一提示下回答的语义分散与模板复用。OLMo/Qwen 的确认性对比显示条件质量提升，同时多项过渡中多样性收缩；思维链收窄多样性却不改善幽默。把“更好笑”和“更不多样”同时量化的思路，对生成评估有长期参考价值。局限是仅有摘要，方法和稳健性无法判断。</p>
+<p><strong>「什么时候再读」</strong> 当你需要评估模型的后训练是否在提升生成质量时牺牲了多样性，或准备设计笑话与创意文本的评测时，可回看本文；其判断目前受限于仅有摘要。</p>
+<p><strong>标签</strong>: <code>#LLM evaluation</code>, <code>#humor</code>, <code>#post-training</code>, <code>#diversity</code>, <code>#empirical study</code></p>
 <hr /></article></main><footer>这是候选阅读清单，模型推荐仅供参考。收录由我自己决定。<br>由 <a href="https://github.com/Thysrael/Horizon">Horizon</a> 整理 · <a href="https://github.com/fullstackjam/horizon">源码与订阅配置</a></footer></div></body></html>
