@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>给自己留一点阅读时间 · Jam's Reading List</title><meta name="description" content="一些值得认真读，也值得以后重读的文章。">
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='56'%3E📖%3C/text%3E%3C/svg%3E"></head>
+<body><div class="wrap"><header class="brand"><a class="wordmark" href="/">Jam's Reading List</a><a class="small" href="/archive/">往期清单 ↗</a></header>
+<main><p class="eyebrow">本期候选 · 2026-12-17</p><h1>给自己留一点阅读时间</h1>
+<p class="intro">一些值得认真读，也值得以后重读的文章。先看看推荐理由，再决定打开原文、读一读，或者收进自己的阅读清单。</p>
+<article><blockquote>
+<p>从 238 篇候选中选出 7 篇值得读的文章。</p>
+</blockquote>
+<hr />
+<p><strong>本期值得读</strong></p>
+<ol>
+<li><a href="#item-reading-1">重新思考 Claude Code 最佳实践</a> ⭐️ 8.2/10</li>
+<li><a href="#item-reading-2">大语言模型对心理测验的回答能支持什么：态度与心理状态测量的稳定性及语言效应</a> ⭐️ 8.0/10</li>
+<li><a href="#item-reading-3">大量抓取被浪费：我们研究了如何让它更聪明</a> ⭐️ 7.9/10</li>
+<li><a href="#item-reading-4">用单遍 token 分数检测小型本地语言模型的意图与槽位抽取错误</a> ⭐️ 7.8/10</li>
+<li><a href="#item-reading-5">当没有任务时：指令微调大语言模型的默认助手模式</a> ⭐️ 7.8/10</li>
+<li><a href="#item-reading-6">如何用 Karakeep 保存网页，并确认它们仍能打开</a> ⭐️ 7.2/10</li>
+<li><a href="#item-reading-7">艾尔登法环剧情知识整理：个人设定笔记</a> ⭐️ 7.0/10</li>
+</ol>
+<hr />
+<h2>本期值得读</h2>
+<p><a id="item-reading-1"></a></p>
+<h3><a href="https://claude.dev/blog/rethinking-claude-code-best-practices/">重新思考 Claude Code 最佳实践</a> ⭐️ 8.2/10</h3>
+<p>本文主张 Claude Code 最佳实践从提示词设计转向环境配置：当开发者不再逐步监督长时间运行的会话时，模型、工具链和运行环境必须接手引导、审批、检查与编排，并以权限规则、沙箱、钩子和 CI 兜底。</p>
+<p>rss · claude.dev Blog · 12月16日 12:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 最值得读的是它把“人退出每一步”拆成可落实的接手者：引导交给模型，审批交给自动模式，拦截交给拒绝规则与沙箱，检查交给测试、钩子和 CI。文中 1,053 人测试里仅约 14% 发现植入的危险命令，自动模式拦住 89%，说明概率判断有用但不够；拒绝规则只匹配命令文本、沙箱并非安全边界也讲得清楚。这种“无人监督时谁兜底”的思路比具体配置更耐久。</p>
+<p><strong>「什么时候再读」</strong> 当你让 Claude Code 在云端连续运行数小时，或团队并行开多个会话时，可回来核对权限、沙箱、钩子与 CI 分工；具体命令和功能会过时，需对照当前文档。</p>
+<p><strong>标签</strong>: <code>#AI coding agents</code>, <code>#developer tooling</code>, <code>#security</code>, <code>#CI/CD</code>, <code>#long-running workflows</code></p>
+<hr />
+<p><a id="item-reading-2"></a></p>
+<h3><a href="https://arxiv.org/abs/2612.24347">大语言模型对心理测验的回答能支持什么：态度与心理状态测量的稳定性及语言效应</a> ⭐️ 8.0/10</h3>
+<p>这项研究让 27 个大语言模型重复作答社会支配倾向、威权主义与心智理论测验，考察回答是否稳定、是否受语言影响，以及能否支持对单个模型的比较。</p>
+<p>rss · arXiv — cs.CL · 12月16日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 摘要提供的具体证据很有方法学价值：多数信度系数偏高时，仍有五分之一的模型—题目组合至少改答一次；中文版 SDO6 分数系统性高于英文版，但主要是回答不那么极端而非立场翻转。它提醒研究者区分群体、单个模型与单题结论，并在作个体判断前重复施测。这些原则不依赖具体模型，数年后仍适用于 LLM 心理测量。</p>
+<p><strong>「什么时候再读」</strong> 当你要把 LLM 当作被试、比较单个模型或跨语言作答，或凭单题分数下结论时，可回到这里核对施测层级与重复次数。摘要明确未确立与人类的等价性，所测模型范围也限制外推。</p>
+<p><strong>标签</strong>: <code>#LLM evaluation</code>, <code>#psychometrics</code>, <code>#reproducibility</code>, <code>#measurement validity</code>, <code>#language effects</code></p>
+<hr />
+<p><a id="item-reading-3"></a></p>
+<h3><a href="https://blog.cloudflare.com/crawler-waste-freshness/">大量抓取被浪费：我们研究了如何让它更聪明</a> ⭐️ 7.9/10</h3>
+<p>文章基于 Cloudflare 2026 年 11 月的网络日志测量具名爬虫请求，发现约三成重复取得已有答案，并将其分为循环抓取、内容未变、重访已失效或被禁止地址、频繁重读 robots.txt 四类，讨论网站如何提供新鲜度信号。</p>
+<p>rss · Cloudflare Blog · 12月16日 14:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 最有用的是把“浪费”拆成四类并对应不同解法：循环可靠限速或缓存，文件可用条件请求，而未变页面、已失效或禁止地址仍需站点事先告知。约 60 万次内容指纹回访中三成未变；静态文件约九成返回 304，页面仅约一成，显示瓶颈在验证信息质量。作者也说明结果是保守下限，依赖部分站点指纹与估算，“重复”指请求而非意图。这套分类多年后仍可用于评估抓取预算和新鲜度信号。</p>
+<p><strong>「什么时候再读」</strong> 当你要设计爬虫调度、配置缓存或评估新鲜度接口的收益时，可回看这套分类；但数据来自 2026 年 11 月且为下限估算，后续效果仍待作者测量。</p>
+<p><strong>标签</strong>: <code>#web crawling</code>, <code>#HTTP caching</code>, <code>#AI search</code>, <code>#web infrastructure</code>, <code>#measurement</code></p>
+<hr />
+<p><a id="item-reading-4"></a></p>
+<h3><a href="https://arxiv.org/abs/2612.23581">用单遍 token 分数检测小型本地语言模型的意图与槽位抽取错误</a> ⭐️ 7.8/10</h3>
+<p>论文摘要比较小型本地模型在意图与槽位抽取中，用推理时信号筛查错误记录的效果。作者发现，单遍字段 token 分数的表现优于多样本分歧，并通过复现实验在复核预算下检验收益与局限。</p>
+<p>rss · arXiv — cs.CL · 12月16日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 它把“答案是否正确”与“采样是否一致”分开：错误记录也可能被多个样本重复，分歧因此漏检。摘要报告字段分数的 AUROC 为 0.80–0.83，分歧为 0.60–0.69，复现中差距为 0.17–0.20；30%复核预算下每千请求多选出 30–62 个标注不一致，10%时差值区间跨零。其价值在于给出简单的复核排序基线，并标出低预算与短英文、单机条件的边界。</p>
+<p><strong>「什么时候再读」</strong> 当你要为结构化抽取结果安排人工复核，或准备在单机、短英文输入之外复现单遍字段 token 分数时，可再读；若依赖多样本一致性筛查，也值得重看其适用边界。</p>
+<p><strong>标签</strong>: <code>#NLP</code>, <code>#intent-and-slot extraction</code>, <code>#uncertainty estimation</code>, <code>#small language models</code>, <code>#error detection</code></p>
+<hr />
+<p><a id="item-reading-5"></a></p>
+<h3><a href="https://arxiv.org/abs/2612.09633">当没有任务时：指令微调大语言模型的默认助手模式</a> ⭐️ 7.8/10</h3>
+<p>本文提出指令微调语言模型在空消息、问候或空白等“无任务”输入下，会进入可测量的默认助手模式，并用跨模型可分性、激活修补与消融实验论证其因果作用，同时报告缩放趋势和若干无效下游结果。</p>
+<p>rss · arXiv — cs.CL · 12月16日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 最值得读的是把“空输入下模型已在扮演助手”落成可检验的内部表征：八类无任务输入与任务状态线性可分，修补该方向会把结构化代码输出改成寒暄，消融会移除向休息状态引导时的收缩；对照还表明聊天协议即使对基座权重也会诱发它。这些探测与因果验证思路可迁移到其他模型行为研究，算术准确率未提升的零结果也值得保留。现有材料仅为摘要，完整方法与统计细节仍需查全文。</p>
+<p><strong>「什么时候再读」</strong> 若你要设计探测指令微调模型默认行为、或评估激活引导能否改善实际任务表现时可回看；注意结论来自至 2026 年 12 月的少数中小模型，且当前材料仅有摘要可供核查。</p>
+<p><strong>标签</strong>: <code>#LLM interpretability</code>, <code>#instruction tuning</code>, <code>#activation steering</code>, <code>#empirical ML</code></p>
+<hr />
+<p><a id="item-reading-6"></a></p>
+<h3><a href="https://fossfeed.com/noted/karakeep-archive">如何用 Karakeep 保存网页，并确认它们仍能打开</a> ⭐️ 7.2/10</h3>
+<p>作者在自托管的 Karakeep 0.36.0 上实测整页存档：48 个书签不到一秒被接收，存档却用了 3 分 37 秒；再断网打开导出的 HTML，核对哪些页面真能离线阅读，指出书签被接收不等于存下可用副本。</p>
+<p>rss · Noted · 12月16日 14:38 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 价值在于把“已保存”和“可离线打开”分开验证：作者给出 CRAWLER_FULL_PAGE_ARCHIVE 开关与 8 MB 大小上限，逐页断网测试，发现 xkcd 漫画正常、依赖 JavaScript 运行的游戏离线打不开，被爬虫拒连的链接只剩空书签。配合分批队列耗时与“到测试时限即停、并非容量上限”的坦白说明，这套核对方法比具体版本号更耐久。</p>
+<p><strong>「什么时候再读」</strong> 批量迁移旧书签前，或打算依赖某页离线可读时：先小批量开启整页存档、查磁盘占用并逐个打开副本，交互功能要离线试一次。文中数据仅对应 0.36.0 与本地测试环境。</p>
+<p><strong>标签</strong>: <code>#Karakeep</code>, <code>#self-hosting</code>, <code>#web-archiving</code>, <code>#bookmarks</code>, <code>#offline-access</code></p>
+<hr />
+<p><a id="item-reading-7"></a></p>
+<h3><a href="https://11010.net/p/elder-ring-reback/">艾尔登法环剧情知识整理：个人设定笔记</a> ⭐️ 7.0/10</h3>
+<p>作者结合本体与 DLC，围绕《艾尔登法环》世界观、九枚大卢恩持有者的目标、六大结局差异及死根、拉塔恩、拉卡德等疑问，整理出一份带个人推论的剧情笔记，并标出未解之处。</p>
+<p>rss · 逍遥客 · 12月16日 01:16 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 它的价值不在原创考据，而在于把零散设定组织成可回查的框架：用大卢恩持有者目标表对照各方动机，把四个修复结局与群星、癫火按是否保留法环分组，并逐条辨析死根如何破坏归树循环。作者也区分游戏明示、推断与 DLC 留下的疑问，适合玩家回查时快速厘清思路；但结局偏好排序较主观，长期价值主要限于该作玩家。</p>
+<p><strong>「什么时候再读」</strong> 当你重玩到魔法学院、死眠支线或准备选择结局，想快速回忆大卢恩持有者动机、死根因果链与各结局代价时，可回来查阅；它更适合当作设定索引，而非完整考据。</p>
+<p><strong>标签</strong>: <code>#艾尔登法环</code>, <code>#游戏剧情</code>, <code>#世界观解析</code>, <code>#结局分析</code>, <code>#剧情整理</code></p>
+<hr /></article></main><footer>这是候选阅读清单，模型推荐仅供参考。收录由我自己决定。<br>由 <a href="https://github.com/Thysrael/Horizon">Horizon</a> 整理 · <a href="https://github.com/fullstackjam/horizon">源码与订阅配置</a></footer></div></body></html>
