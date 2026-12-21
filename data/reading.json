@@ -422,8 +422,7 @@
         "name": "AI Engineer",
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLKPca3kwwd-B59HNr-_lvA",
         "category": "engineering",
-        "profile": "reading",
-        "content_extractor": "trafilatura"
+        "profile": "reading"
       }
     ]
   },
