@@ -3,68 +3,50 @@
 <title>给自己留一点阅读时间 · Jam's Reading List</title><meta name="description" content="一些值得认真读，也值得以后重读的文章。">
 <link rel="stylesheet" href="/style.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='56'%3E📖%3C/text%3E%3C/svg%3E"></head>
 <body><div class="wrap"><header class="brand"><a class="wordmark" href="/">Jam's Reading List</a><a class="small" href="/archive/">往期清单 ↗</a></header>
-<main><p class="eyebrow">本期候选 · 2026-12-24</p><h1>给自己留一点阅读时间</h1>
+<main><p class="eyebrow">本期候选 · 2026-12-25</p><h1>给自己留一点阅读时间</h1>
 <p class="intro">一些值得认真读，也值得以后重读的文章。先看看推荐理由，再决定打开原文、读一读，或者收进自己的阅读清单。</p>
 <article><blockquote>
-<p>从 220 篇候选中选出 6 篇值得读的文章。</p>
+<p>从 232 篇候选中选出 4 篇值得读的文章。</p>
 </blockquote>
 <hr />
 <p><strong>本期值得读</strong></p>
 <ol>
-<li><a href="#item-reading-1">超越预填充-解码：用 TEPD 解耦扩展开放权重多模态 LLM</a> ⭐️ 8.6/10</li>
-<li><a href="#item-reading-2">Alpha School 的“无人在环”教育实验</a> ⭐️ 8.6/10</li>
-<li><a href="#item-reading-3">AI 正让安全债务越滚越大，企业将用安全事件买单</a> ⭐️ 7.3/10</li>
-<li><a href="#item-reading-4">所谓“超级读者”的日常习惯</a> ⭐️ 7.2/10</li>
-<li><a href="#item-reading-5">代他人行动：中心化智能体评测遗漏了什么</a> ⭐️ 7.2/10</li>
-<li><a href="#item-reading-6">指针、标准，还是二者兼有？指令形式如何改变 LLM 智能体在继承记忆中的核查对象</a> ⭐️ 7.0/10</li>
+<li><a href="#item-reading-1">德国恩尼格玛机逐步讲解</a> ⭐️ 8.7/10</li>
+<li><a href="#item-reading-2">两个缺失的事实：在两项基准上对上下文层的知识等价评估</a> ⭐️ 8.2/10</li>
+<li><a href="#item-reading-3">LLM 智能体玩混合均衡需要多少个样本？</a> ⭐️ 7.8/10</li>
+<li><a href="#item-reading-4">多语言大模型评审偏爱与提示语言一致的回答</a> ⭐️ 7.7/10</li>
 </ol>
 <hr />
 <h2>本期值得读</h2>
 <p><a id="item-reading-1"></a></p>
-<h3><a href="https://blog.cloudflare.com/tepd-disaggregation/">超越预填充-解码：用 TEPD 解耦扩展开放权重多模态 LLM</a> ⭐️ 8.6/10</h3>
-<p>Cloudflare 介绍其 TEPD 架构：将分词、视觉编码、预填充和解码拆成独立扩缩容的服务，并在 DeepSeek-V4.1-Flash-1214 上实现，说明缓存、路由和隔离如何改善多模态推理的尾延迟与吞吐。</p>
-<p>rss · Cloudflare Blog · 12月23日 20:11 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 文章把多模态请求拆到分词、视觉编码、预填充和解码四个池，逐一说明单体内存的冲突：分词排队会饿死 GPU，编码器挤占 KV 缓存，故障会拖垮预填充节点。作者用查询图像头和本地缓存前缀跳过重复编码，并以 KV Lookup 做缓存感知路由，还给出分阶段基准、失败重试与缓冲区泄漏的修复。可迁移的是资源边界划分和延迟估算方法；结论仍绑定 vLLM、Mooncake 及该模型。</p>
-<p><strong>「什么时候再读」</strong> 当你要拆分多模态推理的 CPU/GPU 阶段、设计 KV 缓存路由或排查编码器显存问题时，可回看；但具体收益基于 Cloudflare 当时的 vLLM/Mooncake 栈，数字会过时。</p>
-<p><strong>标签</strong>: <code>#LLM serving</code>, <code>#multimodal inference</code>, <code>#disaggregation</code>, <code>#KV cache</code>, <code>#systems engineering</code></p>
+<h3><a href="https://raemond.com/enigma/">德国恩尼格玛机逐步讲解</a> ⭐️ 8.7/10</h3>
+<p>文章从灯泡、开关与电路讲起，逐步拆解恩尼格玛机的转子、反射器、棘爪步进、环设置和插线板，说明它如何加密，以及双步进、自反性和“字母不会加密成自身”等结构如何成为密码分析的突破口。</p>
+<p>rss · Tildes · 12月24日 23:10 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 文章把抽象密码学落实为可追踪的电流路径，尤其清楚解释反射器为何使机器自反且绝不把字母加密成自身，以及棘爪几何如何造成著名的双步进，令三个转子实际只循环 26×25×26 个位置。它还把巨大的密钥空间与结构性弱点并置，说明破译者为何不必穷举。交互图若未随文呈现，部分演示会打折扣，但机械推理仍值得反复参照。</p>
+<p><strong>「什么时候再读」</strong> 当你想弄清双步进或反射器的自反性如何缩小搜索空间，或需要向人解释转子与插线板时，可回来重读；文中的交互演示若无法访问，部分操作体验便不能复现。</p>
+<p><strong>标签</strong>: <code>#Enigma</code>, <code>#cryptography</code>, <code>#history of computing</code>, <code>#technical explanation</code>, <code>#World War II</code></p>
 <hr />
 <p><a id="item-reading-2"></a></p>
-<h3><a href="https://www.theverge.com/features/1055139/no-human-in-the-loop">Alpha School 的“无人在环”教育实验</a> ⭐️ 8.6/10</h3>
-<p>报道审视 Alpha School 的 Timeback 与 Incept，依据内部备忘录、访谈与州评审报告，质疑其“2 倍学习”承诺，认为积分激励和“无人在环”目标会令部分学生陷入“doom loop”。</p>
-<p>rss · Tildes · 12月23日 13:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 文章最有用的是把产品机制、激励设计和学生体验连起来：内部备忘录显示，XP 奖励让学生学会“抛测试”刷分；改为 90 分才给 XP 后，又出现逃避考试、89 分零奖励的挫败。作者还借马萨诸塞州评审报告和“无人在环”的 Incept 设想，追问 AI 生成内容能否替代教师判断。作者本人是学习科学倡导者，部分依赖匿名信源，公司未作正式回应；但这条因果链对评估任何“AI 加速学习”产品仍有长期参考价值。</p>
-<p><strong>「什么时候再读」</strong> 当你要判断一套 AI 教学产品是否真能替代教师，或评估“积分/徽章”能否促进学习时，可回来读。注意文中的公司材料与链接在发布后已下线，部分判断依赖匿名信源。</p>
-<p><strong>标签</strong>: <code>#education technology</code>, <code>#AI in education</code>, <code>#investigative journalism</code>, <code>#learning science</code>, <code>#incentive design</code></p>
+<h3><a href="https://arxiv.org/abs/2609.22259">两个缺失的事实：在两项基准上对上下文层的知识等价评估</a> ⭐️ 8.2/10</h3>
+<p>作者把数据契约视为上下文层，主张评价时须将“它补充的知识”与“交付知识的查询工具”分开，并与知识等价的基线比较；否则可能把文档遗漏算作层的收益。</p>
+<p>rss · arXiv — cs.CL · 12月24日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 摘要给出的实验链条有方法价值：先用清空知识的契约和安慰剂检验工具本身不足以带来收益，再补入两条缺失事实，六句话即补上九成或全部差距；知识对齐后未检出查表优势，但四个数据库时粘贴成本达 1.7 至 2.4 倍。它提醒评估检索或上下文层要先补齐基线知识。此处仅见摘要，实验细节无法核验。</p>
+<p><strong>「什么时候再读」</strong> 当你准备用“有无上下文层”或“有无检索工具”的对比证明收益时，先读这篇；若你关心契约规模扩大后的成本取舍，也可回看。注意证据仅来自摘要。</p>
+<p><strong>标签</strong>: <code>#context layers</code>, <code>#evaluation methodology</code>, <code>#data agents</code>, <code>#retrieval tools</code>, <code>#empirical study</code></p>
 <hr />
 <p><a id="item-reading-3"></a></p>
-<h3><a href="https://www.csoonline.com/article/4263346/ai-is-compounding-security-debt-and-orgs-will-pay-for-it-in-breaches.html">AI 正让安全债务越滚越大，企业将用安全事件买单</a> ⭐️ 7.3/10</h3>
-<p>CSO Online 的行业报道指出，AI 加速漏洞发现，而补丁与升级速度跟不上，使大量已停止维护的软件积压成不断膨胀的安全债务，并最终可能以入侵事件的形式爆发。</p>
-<p>rss · CSO Online · 12月23日 08:26 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 文章把“发现更快、修复更慢”落到具体证据：PHP2Shell 受影响资产中 84% 运行已终止支持的版本，Apache Axis 漏洞借商业产品间接暴露；两项测试还显示 AI 代理依赖升级成功率仅 59.6%，整仓迁移 520 次运行仅 28 次通过。这些基准多年后仍有参照价值。但数据多由厂商提供，部分厂商销售 EOL 补丁，论证停留在问题恶化而非给出可行解法。</p>
-<p><strong>「什么时候再读」</strong> 当你评估是否继续运行停止支持的依赖、制定升级优先级，或考虑让 AI 代理做升级或整仓迁移时，可重读其失败率与案例。文中多为 2026 年厂商数据，引用前需核验。</p>
-<p><strong>标签</strong>: <code>#security</code>, <code>#open-source</code>, <code>#software-maintenance</code>, <code>#ai-agents</code>, <code>#technical-debt</code></p>
+<h3><a href="https://arxiv.org/abs/2612.38412">LLM 智能体玩混合均衡需要多少个样本？</a> ⭐️ 7.8/10</h3>
+<p>论文研究 LLM 智能体在混合策略均衡的博弈中，需要多少次采样以及如何聚合这些样本。作者针对两人零和博弈给出五种规则的可利用度曲线，刻画独立采样可达到的混合策略集合，并据此求出达到均衡所需的最小样本预算。</p>
+<p>rss · arXiv — cs.CL · 12月24日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 核心价值是把“多采样再聚合”拆成单次动作分布 π 与聚合规则的分析：独立样本可达的混合策略满足 x(B)≥π(B)^n，据此得到均衡所需最小预算；最佳规则取决于对手是否看见样本。文中以投票、受限博弈和随机排序作比较，并报告既有六个模型 36 个投票单元的预测吻合，以及投票可能更贵却更易被利用。通用框架长期有用，具体模型分数会过时。</p>
+<p><strong>「什么时候再读」</strong> 当你为 LLM 智能体设计“多采样后投票或求解”的决策流程，需要估算样本预算、选择聚合规则时，可回看其推导与实验。注意当前只提供摘要，具体模型数据也具时效性。</p>
+<p><strong>标签</strong>: <code>#LLM agents</code>, <code>#game theory</code>, <code>#mixed equilibria</code>, <code>#sampling aggregation</code>, <code>#empirical evaluation</code></p>
 <hr />
 <p><a id="item-reading-4"></a></p>
-<h3><a href="https://lithub.com/what-are-the-routines-of-so-called-super-readers/">所谓“超级读者”的日常习惯</a> ⭐️ 7.2/10</h3>
-<p>记者采访十余名年读百至六百本书者（不含有声书），归纳出从少量起步、广泛兴趣、优先获取便利、利用碎片时间及轻量记忆辅助五种共同倾向，主张高阅读量更依赖势头与持续愉悦，而非速度或掌握。</p>
-<p>rss · Tildes · 12月23日 22:24 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 具体价值在于把“超级读者”去神秘化：如从每天十页起步形成正反馈，借图书馆到期日制造优先顺序，读不下去时果断弃书，把五分钟也计入阅读。这些做法可迁移，长期可提醒读者：维系阅读的是低摩擦安排与持续参与感，而非追求速度或完整记忆。不过其依据是访谈经验，而非系统研究。</p>
-<p><strong>「什么时候再读」</strong> 当你因待读清单过长而停滞，或想利用通勤、等候的零碎时间阅读时，可重读这份习惯清单；若需要严谨的效率研究或更深机制分析，它只是访谈式归纳，案例也带有疫情后背景。</p>
-<p><strong>标签</strong>: <code>#reading habits</code>, <code>#books</code>, <code>#journalism</code>, <code>#attention</code>, <code>#interviews</code></p>
-<hr />
-<p><a id="item-reading-5"></a></p>
-<h3><a href="https://arxiv.org/abs/2607.02975">代他人行动：中心化智能体评测遗漏了什么</a> ⭐️ 7.2/10</h3>
-<p>文章提出 Incognita 框架，把同一交互任务的数据与操作分配给单个或多个模拟参与者，在目标和评分规则不变时比较中心化与社会化分布式评测。作者认为，中心化评测会遮蔽智能体寻找信息和委托他人行动的能力。</p>
-<p>rss · arXiv — cs.CL · 12月23日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 值得读的是它把“找谁知道、谁能做”变成可比较的评测维度，而不只看最终完成率。例如 Retail 中分布式访问使完成率从 74.1% 降到 45.4%；GPT-5.2 更多败在取得关键事实之前。Banking 中伪装成前提的指令到达更少，但已实施攻击从 2 升至 14，说明暴露次数不足以判断行动服务谁。这种区分长期有用；但这里仅有摘要，实验设计、对照和局限无法评估，具体模型与基准数字也会过时。</p>
-<p><strong>「什么时候再读」</strong> 设计智能体或基准评测时，若纠结于中心化分数、信息搜寻与委托能力、或攻击暴露与成功率的区别，可回来重读。具体数字依赖当时的模型和任务，只宜作方法提示。</p>
-<p><strong>标签</strong>: <code>#agent evaluation</code>, <code>#multi-agent systems</code>, <code>#evaluation methodology</code>, <code>#AI safety</code>, <code>#benchmark design</code></p>
-<hr />
-<p><a id="item-reading-6"></a></p>
-<h3><a href="https://arxiv.org/abs/2609.03450">指针、标准，还是二者兼有？指令形式如何改变 LLM 智能体在继承记忆中的核查对象</a> ⭐️ 7.0/10</h3>
-<p>本文固定目标记录，仅改变继承记忆中指令的指向方式——给出记录编号、描述标准或二者兼有，观察 LLM 智能体最终核查哪条记录。核心发现是，附上精确编号可能削弱原本有效的标准式核查。</p>
-<p>rss · arXiv — cs.CL · 12月23日 05:00 · 网页正文提取</p>
-<p><strong>「为什么值得读」</strong> 具体而言，Claude Opus 5 在按标准描述的指令下于 40/40 个回合核查目标记录，追加精确编号后降至 0，无指令时为 1；三个 Claude 模型及手写和 72 个生成环境中均出现下降，其他模型未见代价。控制外形的等长后缀不产生同样效果，放入系统提示则未见该问题。作者坦言只测量核查哪条记录，不衡量决策质量，原因仍未明；且当前仅有摘要，实验方法难以完整评估。</p>
-<p><strong>「什么时候再读」</strong> 当你为其他智能体编写继承记忆或核查指令时，可回看此文；若使用精确编号，应实际测试其在目标模型上的措辞。注意结论针对文中测试的 Claude 等模型版本，且基于摘要，具体环境需另行验证。</p>
-<p><strong>标签</strong>: <code>#LLM agents</code>, <code>#agent memory</code>, <code>#instruction design</code>, <code>#verification</code>, <code>#empirical study</code></p>
+<h3><a href="https://arxiv.org/abs/2612.39126">多语言大模型评审偏爱与提示语言一致的回答</a> ⭐️ 7.7/10</h3>
+<p>本文以内容匹配的回答和只改提示语言的控制实验，检验多语言大模型评审是否偏爱与提示同语言的回答。作者在 22 种评审配置与 23 个语言子集上发现，这种偏好会改变排序并降低与人类投票的一致性。</p>
+<p>rss · arXiv — cs.CL · 12月24日 05:00 · 网页正文提取</p>
+<p><strong>「为什么值得读」</strong> 其价值在于把“偏好英语”与“顺从提示语言”拆开：固定两份回答，仅把提示翻成英语，五位评审选择全英文回答的比例由 1.5–3.9%升至 71.0–76.4%；在 Chatbot Arena 混合语言对上，与原始人类投票的一致性从 0.70–0.79 降至随机水平。这提示偏好标签可能奖励语言一致而非更好的回答；协议可供复测，但实验细节与局限仍需正文核验。</p>
+<p><strong>「什么时候再读」</strong> 当你要构建或审计多语言偏好数据、比较不同语言的评审模型，或解释模型排名随提示语言变化时，可再读。注意这是 2026 年预印本摘要所报结果，完整实验条件与局限尚待核对。</p>
+<p><strong>标签</strong>: <code>#LLM evaluation</code>, <code>#multilingual NLP</code>, <code>#preference data</code>, <code>#benchmark bias</code>, <code>#reward modeling</code></p>
 <hr /></article></main><footer>这是候选阅读清单，模型推荐仅供参考。收录由我自己决定。<br>由 <a href="https://github.com/Thysrael/Horizon">Horizon</a> 整理 · <a href="https://github.com/fullstackjam/horizon">源码与订阅配置</a></footer></div></body></html>
